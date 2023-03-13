@@ -32,6 +32,10 @@ Syntax: `*FX osbyte, params`
 
 Execute an OSBYTE command.
 
+The only OSBYTE commands supported at the moment are:
+
+- &13: Wait for vertical blank retrace
+
 ### VERSION
 
 Syntax: `*VERSION`
