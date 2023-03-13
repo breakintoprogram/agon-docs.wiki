@@ -49,16 +49,16 @@ Press CTRL+ALT+DEL to soft-boot the Z80. Note that this assumes that MOS is stil
 1. Commands can be abbreviated with a dot, so `DELETE myfile` and `DEL. myfile` are equivalent.
 2. Commands are case-insensitive and parameters are space delimited.
 3. In the syntax description, optional parameters are written as `<param>`
-4. Default LOAD and RUN address is set to 0x040000
-5. Numbers are in decimal and can be prefixed by '&' for hexadecimal.
-6. Addresses are 24-bit, unless otherwise specified
+4. The dot (.) character can be used as a substitution for an optional numeric parameter
+5. Default LOAD and RUN address is set to 0x040000
+6. Numbers are in decimal and can be prefixed by '&' for hexadecimal.
+7. Addresses are 24-bit, unless otherwise specified
 	- `&000000 - &01FFFF`: MOS (Flash ROM)
 	- `&040000 - &0BDFFF`: User RAM
 	- `&0B0000 - &0B7FFF`: Storage for loading MOS star command executables off SD card 
 	- `&0BC000 - 0BFFFFF`: Global heap and stack
-7. The RUN command checks a header embedded from byte 64 of the executable and can run either Z80 or ADL mode executables 
-8. MOS will also search the `mos` folder on the SD card for any executables, and will run those like built-in MOS commands
-9. The dot (.) character can be used as a substitution for a default numeric parameter
+8. The RUN command checks a header embedded from byte 64 of the executable and can run either Z80 or ADL mode executables 
+9. MOS will also search the `mos` folder on the SD card for any executables, and will run those like built-in MOS commands
 
 ### CAT
 
