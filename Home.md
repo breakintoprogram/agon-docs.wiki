@@ -14,5 +14,5 @@ There is a second CPU dedicated to handling video, sound, and keyboard, an ESP32
 The Quark firmware is the official operating system for the Agon Light. It consists of three main components:
 
 * [[MOS]]: Machine Operating System
-* VDP: Visual Display Processor
+* [[VDP]]: Visual Display Processor
 * [[BBC Basic for Z80]]: A specially adapted port of R.T.Russell's excellent BASIC interpreter
