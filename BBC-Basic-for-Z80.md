@@ -14,21 +14,31 @@ If you are not familiar with the BASIC programming language, or need a refresher
 
 The following * commands are supported
 
-### *BYE
+### BYE
+
+Syntax: `*BYE`
 
 Exit BASIC and return to MOS.
 
-### *EDIT linenum
+### EDIT
+
+Syntax: `*EDIT linenum`
 
 Pull a line into the editor for editing.
 
-### *FX osbyte, params
+### FX
+
+Syntax: `*FX osbyte, params`
 
 Execute an OSBYTE command.
 
-### *VERSION
+### VERSION
+
+Syntax: `*VERSION`
 
 Display the current version of BBC BASIC
+
+### MOS commands
 
 In addition, any of the MOS commands can be called by prefixing them with a *
 
@@ -48,35 +58,42 @@ The following file extensions are supported:
 
 If a file extension is omitted, ".BBC" is assumed. File extensions `.TXT` and `.ASC` are equivalent to `.BAS`
 
-### MODE n
+### MODE
 
 The modes differ from those on the BBC series of microcomputers. Please refer to the VDP documentation for more details.
 
-### COLOUR c
-### COLOUR l,p
-### COLOUR l,r,g,b
+### COLOUR
 
-If one parameter is passed:
+Syntax: `COLOUR c`
+
+Change the the current text output colour
 
 - If c is between 0 and 79, the foreground text colour will be set
 - If c is between 128 and 207, the background text colour will be set
 
-For paletted modes, it is possible to change the logical (palette) colour for a physical one:
+The following two commands are only applicable to paletted modes with less than 64 colours.
 
-- `COLOUR l,p`: Set the logical colour l to the physical colour p
-- `COLOUR l,r,g,b`: Set the logical colour l to the physical colour rgb value
+Syntax: `COLOUR l,p`
 
-Note that the AGON has four levels per colour component: &00, &55, &AA and &FF.
+Set the logical colour l to the physical colour p
 
-### GCOL mode,c
+Syntax: `COLOUR l,r,g,b`
+
+### GCOL
+
+Syntax: `GCOL mode,c`
 
 Set the graphics colour to c; mode is currently ignored.
 
-### POINT(x,y)
+### POINT
 
-This returns the index of the colour at pixel position (x, y)
+Syntax: `POINT(x,y)`
 
-### PLOT mode,x,y
+This returns the physical colour index of the colour at pixel position (x, y)
+
+### PLOT
+
+Syntax: `PLOT mode,x,y`
 
 Plot supports the following operations:
 
@@ -86,11 +103,17 @@ Plot supports the following operations:
 - 144: Circle with radius specified either by x or y
 - 148: Circle passing through point x,y
 
-### GET$(x,y)
+### GET$
+
+Syntax: `GET$(x,y)`
 
 Returns the ASCII character at position x,y
 
-### SOUND channel,volume,pitch,duration 
+### SOUND
+
+Syntax: `SOUND channel,volume,pitch,duration`
+
+Play a sound through the Agon Light buzzer and audio output jack
 
 - `Channel`: 0 to 2
 - `Volume`: 0 (off) to -15 (full volume)
