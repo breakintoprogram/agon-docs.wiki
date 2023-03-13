@@ -46,3 +46,5 @@ NB:
 ## Links
 
 - [The Byte Attic: Agon Light](https://www.thebyteattic.com/p/agon.html)
+- [Agon Facebook Group](https://www.facebook.com/groups/agoncomputer)
+- [Agon Programmers Facebook Group](https://www.facebook.com/groups/agonprogrammers)
