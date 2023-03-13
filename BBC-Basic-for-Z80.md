@@ -138,7 +138,7 @@ Play a sound through the Agon Light buzzer and audio output jack
 
 ### VDU
 
-The VDU commands on the Agon Light will be familiar to those who have coded on Acorn machines. Please read the VDP documentation for details on what VDU commands are supported.
+The VDU commands on the Agon Light will be familiar to those who have coded on Acorn machines. Please read the [[VDP]] documentation for details on what VDU commands are supported.
 
 ## Inline Assembler
 
