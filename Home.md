@@ -18,7 +18,7 @@ The Quark firmware is the official operating system for the Agon Light. It consi
 
 * [[MOS]]: Machine Operating System
 * [[VDP]]: Visual Display Processor
-* [[BBC Basic for Z80]]: A specially adapted port of R.T.Russell's excellent BASIC interpreter
+* [[BBC BASIC for Agon]]: A specially adapted port of R.T.Russell's excellent BASIC interpreter
 
 ## Where can I buy one?
 
