@@ -1,3 +1,9 @@
+# General
+
+## Is the Agon open source?
+
+The official hardware and software components that are part of the Quark firmware are open source, including BBC BASIC for Agon. Please check the license of any third party applications.
+
 # Software
 
 ## Does AGON support CP/M?
@@ -23,6 +29,18 @@ The AGON comes pre-shipped with BASIC as it is a good language to start coding w
 All suggestions are welcome, though the developers will be concentrating on key features. If we think your idea has legs, we'll add it to the pile.
 
 # Hardware
+
+## What is the difference between the Agon Light and the Olimex Agon Light 2?
+
+The main differences are:
+
+- The keyboard connector is USB, yet still requires a keyboard that supports the PS/2 protocol
+- LIPO battery charging circuit
+- UEXT connector
+- USB C power connector
+- Plastic boxed 34-pin GPIO connector 
+
+And there are some minor revisions to discrete components on the board. Other than that, it is functionally identical to the original Agon Light design.
 
 ## Can you add support for hardware {x}?
 
