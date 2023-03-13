@@ -27,7 +27,7 @@ At time of writing there are four official distributers of the Agon Light:
 - [Olimex Ltd](https://www.olimex.com/Products/Retro-Computers/AgonLight2/open-source-hardware)
 - [PCBWay](https://www.pcbway.com/project/gifts_detail/Agon_light_3f7ffaa8.html)
 - [Agon Light Australia](https://agonlight.gumroad.com/)
-- [Reinhard Schu](http://agon-light.store)
+- [Reinhard Schu (UK)](http://agon-light.store)
 
 Please note that the Olimex version (Agon Light 2) is lightly customised, yet still fully compatible with the original Agon Light.
 
