@@ -58,6 +58,7 @@ Press CTRL+ALT+DEL to soft-boot the Z80. Note that this assumes that MOS is stil
 	- `&0BC000 - 0BFFFFF`: Global heap and stack
 7. The RUN command checks a header embedded from byte 64 of the executable and can run either Z80 or ADL mode executables 
 8. MOS will also search the `mos` folder on the SD card for any executables, and will run those like built-in MOS commands
+9. The dot (.) character can be used as a substitution for a default parameter
 
 ### CAT
 
