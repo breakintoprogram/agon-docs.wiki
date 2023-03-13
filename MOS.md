@@ -42,13 +42,17 @@ RUN
 
 ### CAT
 
-Syntax:`*CAT`
+Syntax:`*CAT <path>`
 
 Directory listing of the current directory. Aliases include `DIR` and `.`
+
+NB: The path parameter will only work in MOS 1.03 or greater.
 
 ### CD
 
 Syntax:`*CD path`
+
+Change current directory
 
 ### CREDITS
 
@@ -56,31 +60,7 @@ Syntax: `*CREDITS`
 
 Output credits and version numbers for third-party libraries used in the Agon firmware
 
-Change current directory
-
-### LOAD
-
-Syntax: `*LOAD filename <addr>`
-
-Load a file from the SD card to the specified address
-
-### MKDIR
-
-Syntax: `*MKDIR filename`
-
-Create a new folder on the SD card
-
-### SAVE
-
-Syntax: `*SAVE filename addr size`
-
-Save a block of memory to the SD card
-
-### RUN
-
-Syntax: `*RUN <addr>`
-
-Call an executable binary loaded in memory
+NB: Requires MOS 1.03 or greater
 
 ### DELETE
 
@@ -88,15 +68,39 @@ Syntax: `*DELETE filename`
 
 Delete a file or folder (must be empty). Aliases include `ERASE`
 
+### JMP
+
+Syntax:`*JMP addr`: Jump to the specified address in memory
+
+### LOAD
+
+Syntax: `*LOAD filename <addr>`
+
+Load a file from the SD card to the specified address. If no parameters are passed, then addr will default to &40000.
+
+### MKDIR
+
+Syntax: `*MKDIR filename`
+
+Create a new folder on the SD card
+
 ### RENAME
 
 Syntax: `*RENAME filename1 filename2`
 
 Rename a file
 
-### JMP
+### RUN
 
-Syntax:`*JMP addr`: Jump to the specified address in memory
+Syntax: `*RUN <addr>`
+
+Call an executable binary loaded in memory. If no parameters are passed, then addr will default to &40000
+
+### SAVE
+
+Syntax: `*SAVE filename addr size`
+
+Save a block of memory to the SD card
 
 ### SET
 
@@ -118,8 +122,12 @@ Set a system option
 - 7: Norwegian
 - 8: Japanese
 
+NB: Keyboard layouts 2 to 8 are only available in MOS 1.03
+
 ### VDU
 
 Syntax: `*VDU <char1> <char2> ... <charN>`
 
 Write a stream of characters to the VDP
+
+NB: Requires MOS 1.03 or greater
