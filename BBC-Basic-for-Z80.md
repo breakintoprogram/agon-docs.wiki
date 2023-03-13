@@ -165,6 +165,8 @@ Example: Print the least significant byte of the internal clock counter
 30 PRINT USR(&FFF4)
 ```
 
+For a full list of system variables, please refer to [mos_api.inc](https://github.com/breakintoprogram/agon-mos/blob/main/src/mos_api.inc).
+
 ### Running star commands with variables
 
 The star command parser does not use the same evaluator as BBC BASIC, so whilst commands can be run in BASIC, variable names are treated as literals.
