@@ -97,7 +97,7 @@ Words are 16 bit, and sent in little-endian format
 Packets:
 
 - `0x00`: General Poll
-- `0x01, keycode, modifiers`: Keyboard
+- `0x01, keycode, modifiers, vkey, keydown`: Keyboard state
 - `0x02, x, y`: Cursor position
 - `0x03, char`: Character read from screen
 - `0x04, r, g, b, index`: Pixel colour read from screen
