@@ -8,9 +8,9 @@ It also provides an API for file I/O and other common operations for BBC Basic f
 
 * A 32GB or less micro-SD card formatted FAT32
 
-### The MOS folder
+## The MOS folder
 
-From version 1.02 of MOS, a `mos` folder needs to be created in the root of the SD card. This is for MOS extensions that run off SD card
+From version 1.02 of MOS, a `mos` folder needs to be created in the root of the SD card. This is for any applications marked as MOS extensions that run off the SD card
 
 ## The autoexec.txt file
 
