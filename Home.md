@@ -1,8 +1,10 @@
 # Welcome to the Agon Light Wiki
+
 This Wiki is the official source for all documentation regarding the Agon Quark firmware and any third-party software development.
 
 ## What is the Agon Light
-The Agon Light is a modern, fully open-source, 8-bit microcomputer and microcontroller in one small, low-cost board. As a computer, it is a standalone device that requires no host PC: it puts out its own video (VGA), audio (2 identical mono channels), accepts a PS/2 keyboard and has its own mass-storage in the form of a µSD card.
+
+The Agon Light is a modern, fully open-source, 8-bit microcomputer and microcontroller in one small, low-cost board, designed by Bernado Kastrup aka The Byte Attic. As a computer, it is a standalone device that requires no host PC: it puts out its own video (VGA), audio (2 identical mono channels), accepts a PS/2 keyboard and has its own mass-storage in the form of a µSD card.
 
 The main CPU is an eZ80F92, a modern Zilog Z80 microcontroller that is fully backwards compatible with the Z80. As well as running in a traditional 8-bit mode with a 64K address space, it can run in 24-bit mode, and is capable of addressing up to 16MB of RAM without paging, and is also capable of running in a hybrid mode with a mixture of 24-bit and 8-bit code.
 
@@ -11,8 +13,22 @@ The eZ80F92 integrates a number of standard peripherals, including a UART, and h
 There is a second CPU dedicated to handling video, sound, and keyboard, an ESP32. This co-processor is linked to the eZ80F92 via a UART, and acts as a graphics terminal.
 
 ## What is the Quark Firmware
+
 The Quark firmware is the official operating system for the Agon Light. It consists of three main components:
 
 * [[MOS]]: Machine Operating System
 * [[VDP]]: Visual Display Processor
 * [[BBC Basic for Z80]]: A specially adapted port of R.T.Russell's excellent BASIC interpreter
+
+## Where can I buy one?
+
+At time of writing there are four official distributers of the Agon Light:
+
+- [Olimex Ltd](https://www.olimex.com/Products/Retro-Computers/AgonLight2/open-source-hardware)
+- [PCBWay](https://www.pcbway.com/project/gifts_detail/Agon_light_3f7ffaa8.html)
+- [Agon Light Australia](https://agonlight.gumroad.com/)
+- [Reinhard Schu](https://docs.google.com/forms/d/1rR05a5SyB8TqMeXd0XyfiB-Sxv9m4oKr38ZgrZhpR0c/viewform?fbclid=IwAR2aiwWqVVtEl26O_Go9Q0kKeS3x2DJRoUlfgG3fHavwq2nydLAmVCZnvn0&edit_requested=true)
+
+## Links
+
+- [The Byte Attic: Agon Light](https://www.thebyteattic.com/p/agon.html)
