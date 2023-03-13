@@ -46,7 +46,17 @@ See the MOS documentation for more details
 
 ## BASIC
 
+The following statements are not currently implemented:
+
+- ENVELOPE
+- ADVAL
+- TIME$
+
 The following statements differ from the BBC Basic standard:
+
+### REM
+
+REM does not tokenise any statements within comments. This is to bring it inline with string literals for internationalisation.
 
 ### LOAD
 ### SAVE
@@ -54,9 +64,9 @@ The following statements differ from the BBC Basic standard:
 The following file extensions are supported:
 
 - `.BBC`: LOAD and SAVE in BBC BASIC for Z80 tokenised format
-- `.BAS`: LOAD and SAVE in plain text format 
+- `.BAS`: LOAD and SAVE in plain text format (also `.TXT` and `.ASC`)
 
-If a file extension is omitted, ".BBC" is assumed. File extensions `.TXT` and `.ASC` are equivalent to `.BAS`
+If a file extension is omitted, ".BBC" is assumed.
 
 ### MODE
 
@@ -123,3 +133,13 @@ Play a sound through the Agon Light buzzer and audio output jack
 ### VDU
 
 The VDU commands on the Agon Light will be familiar to those who have coded on Acorn machines. Please read the VDP documentation for details on what VDU commands are supported.
+
+## Inline Assembler
+
+BBC BASIC for Z80, like its 6502 counterpart, includes an inline assembler. For instructions on usage, please refer to the [original documentation](https://www.bbcbasic.co.uk/bbcbasic/mancpm/bbc3.html#introduction).
+
+In addition to the standard set of Z80 instructions, the following eZ80 instructions have been added
+
+- `MLT`
+
+The assembler will only compile 8-bit Z80 code and there are currently no plans for extending the instruction set much further in this version.
