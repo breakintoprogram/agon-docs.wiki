@@ -25,6 +25,25 @@ CD test
 RUN
 ```
 
+## The MOS editor
+
+MOS implements a line editor that can also be used by third-party apps like BBC BASIC.
+
+It implements the following functionality:
+- Cursor keys to navigate within the block of text in the line (UP and DOWN for multi-line edits)
+- Backspace to delete the character to the left of the current line
+- Text is inserted at the current cursor position
+- Escape is used to quit the editor without entering the text
+- Enter is used to submit the line to the calling application (BBC BASIC, MOS command line, etc)
+
+And for MOS 1.03 onwards:
+- Cursoring left and right off the edge of the screen will wrap the cursor to the adjacent line
+- Home and End keys will cursor to the start and end of the text being edited
+
+## Soft Boot
+
+Press CTRL+ALT+DEL to soft-boot the Z80. Note that this assumes that MOS is still talking to the ESP32.
+
 ## MOS Commands
 
 1. Commands can be abbreviated with a dot, so `DELETE myfile` and `DEL. myfile` are equivalent.
