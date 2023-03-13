@@ -120,5 +120,7 @@ When a key is pressed, a packet is sent with the following data:
 6. SCROLL LOCK
 7. GUI
 ```
+From VDP 1.03, the following key data is also returned
+- vkey: The FabGL virtual keycode
 - keydown: 1 if the key is down, 0 if the key is up
-- vcode: The FabGL virtual keycode
+
