@@ -20,6 +20,16 @@ https://github.com/envenomator/agon-ez80asm
 
 A fully-featured eZ80 assembler that runs on the Agon.
 
+## Forth Interpreter
+
+https://github.com/lennart-benschop/agon-forth
+
+## Agon Utilities
+
+https://github.com/lennart-benschop/agon-utilities
+
+A selection of handy utilities including copy, compare, more, memfill, font, and a full-screen editor with nano-style key bindings.
+
 ## Sokoban
 
 https://github.com/envenomator/agon-sokoban
