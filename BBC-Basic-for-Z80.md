@@ -10,6 +10,23 @@ BBC BASIC for Z80 runs in Z80 mode, that is within a 64K segment. The interprete
 
 If you are not familiar with the BASIC programming language, or need a refresher on BBC BASIC, please refer to the [official documentation here](https://www.bbcbasic.co.uk/bbcbasic/mancpm/index.html), specifically chapters 1 to 4, and the appendices from A onwards.
 
+It needs a full 64K segment, so cannot be run from the MOS folder as a star command.
+
+To run, load into memory and run as follows:
+
+```
+LOAD bbcbasic.bin
+RUN
+```
+
+It is possible to automatically CHAIN (load and run) a BBC BASIC program by passing the filename as a parameter:
+```
+LOAD bbcbasic.bin
+RUN . /path/to/file.bas
+```
+
+Note that passing a . as the first parameter of RUN is informing MOS to use the default value there (&40000)
+
 # Changes specific to Agon Light
 
 ## Star Commands
