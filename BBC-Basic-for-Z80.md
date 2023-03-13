@@ -6,6 +6,8 @@ As an aside, R.T.Russell still supports BBC Basic, and has ported it for a numbe
 
 # Implementation on the Agon Light
 
+BBC BASIC for Z80 runs in Z80 mode, that is within a 64K segment. The interpreter takes around 16K of RAM, leaving around 48K available for user programs and data.
+
 If you are not familiar with the BASIC programming language, or need a refresher on BBC BASIC, please refer to the [official documentation here](https://www.bbcbasic.co.uk/bbcbasic/mancpm/index.html), specifically chapters 1 to 4, and the appendices from A onwards.
 
 # Changes specific to Agon Light
@@ -147,3 +149,36 @@ In addition to the standard set of Z80 instructions, the following eZ80 instruct
 - `MLT`
 
 The assembler will only compile 8-bit Z80 code and there are currently no plans for extending the instruction set much further in this version.
+
+## Integration with MOS
+
+For the most part, the MOS is transparent to BASIC; most of the operations via the MOS and VDP are accessed via normal BBC BASIC statements, with the following exceptions:
+
+### Accessing the MOS system variables
+
+MOS has a small system variables area which is in an area of RAM outside of its 64K segment. To access these, you will need to do an OSBYTE call
+
+Example: Print the least significant byte of the internal clock counter
+```
+10 L%=&00 : REM The system variable to fetch
+20 A%=&A0 : REM The OSBYTE number
+30 PRINT USR(&FFF4)
+```
+
+### Running star commands with variables
+
+The star command parser does not use the same evaluator as BBC BASIC, so whilst commands can be run in BASIC, variable names are treated as literals.
+
+Example: This will not work
+```
+10 INPUT "Filename";f$
+20 INPUT "Load Address";addr%
+30 *LOAD f$ addr%
+```
+
+To do this correctly, you must call the star command indirectly using the OSCLI command
+
+Example: This will work
+```
+30 OSCLI("LOAD " + f$ + " " + STR$(addr%)) 
+```
