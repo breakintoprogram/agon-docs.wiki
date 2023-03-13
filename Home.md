@@ -29,6 +29,8 @@ At time of writing there are four official distributers of the Agon Light:
 - [Agon Light Australia](https://agonlight.gumroad.com/)
 - [Reinhard Schu](https://docs.google.com/forms/d/1rR05a5SyB8TqMeXd0XyfiB-Sxv9m4oKr38ZgrZhpR0c/viewform?fbclid=IwAR2aiwWqVVtEl26O_Go9Q0kKeS3x2DJRoUlfgG3fHavwq2nydLAmVCZnvn0&edit_requested=true)
 
+Please note that the Olimex version (Agon Light 2) is lightly customised, yet still fully compatible with the original Agon Light.
+
 ## Links
 
 - [The Byte Attic: Agon Light](https://www.thebyteattic.com/p/agon.html)
