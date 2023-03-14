@@ -146,6 +146,8 @@ Returns:
 
 - A: File error, or 0 if OK
 
+NB: Requires MOS 1.03 or greater
+
 ### mos_mkdir
 
 Make a folder on the SD card
