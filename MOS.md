@@ -62,9 +62,9 @@ Press CTRL+ALT+DEL to soft-boot the Z80. Note that this assumes that MOS is stil
 
 ### CAT
 
-Syntax:`*CAT <path>`
+Syntax:`*CAT <path>` (Aliases include `DIR` and `.`)
 
-Directory listing of the current directory. Aliases include `DIR` and `.`
+Directory listing of the current directory. 
 
 NB: The path parameter will only work in MOS 1.03 or greater.
 
@@ -73,6 +73,14 @@ NB: The path parameter will only work in MOS 1.03 or greater.
 Syntax:`*CD path`
 
 Change current directory
+
+### COPY
+
+Syntax: `*COPY filename1 filename2`
+
+Create a copy of a file.
+
+NB: Requires MOS 1.03 or greater
 
 ### CREDITS
 
@@ -84,9 +92,9 @@ NB: Requires MOS 1.03 or greater
 
 ### DELETE
 
-Syntax: `*DELETE filename`
+Syntax: `*DELETE filename` (Aliases include `ERASE`)
 
-Delete a file or folder (must be empty). Aliases include `ERASE`
+Delete a file or folder (must be empty). 
 
 ### JMP
 
@@ -106,9 +114,17 @@ Create a new folder on the SD card
 
 ### RENAME
 
-Syntax: `*RENAME filename1 filename2`
+Syntax: `*RENAME filename1 filename2` (Aliases include `MOVE`)
 
-Rename a file
+Rename a file in the same folder
+
+`*RENAME autoexec.txt autoexec.bak`
+
+Rename a file and move to a different folder (the destination folder must exist)
+
+`*RENAME test.bas archive/test.bas`
+
+NB: MOVE alias in MOS 1.03 or greater
 
 ### RUN
 
