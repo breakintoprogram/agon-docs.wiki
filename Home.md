@@ -42,9 +42,3 @@ Minimum:
 NB:
 - The orginal Agon Light requires a PS/2 keyboard, or a USB keyboard that supports the PS/2 protocol with a USB to PS/2 adaptor.
 - The Agon Light 2 requires a USB keyboard that supports the PS/2 protocol, or a PS/2 keyboard with a PS/2 to USB adaptor.
-
-## Links
-
-- [The Byte Attic: Agon Light](https://www.thebyteattic.com/p/agon.html)
-- [Agon Facebook Group](https://www.facebook.com/groups/agoncomputer)
-- [Agon Programmers Facebook Group](https://www.facebook.com/groups/agonprogrammers)
