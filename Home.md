@@ -22,8 +22,9 @@ The Quark firmware is the official operating system for the Agon Light. It consi
 
 ## Where can I buy one?
 
-At time of writing there are four official distributers of the Agon Light:
+At time of writing there are five official distributers of the Agon Light:
 
+- [The Pi Hut](https://thepihut.com/products/agonlight2-z80-bbc-basic-retro-single-board-computer)
 - [Olimex Ltd](https://www.olimex.com/Products/Retro-Computers/AgonLight2/open-source-hardware)
 - [PCBWay](https://www.pcbway.com/project/gifts_detail/Agon_light_3f7ffaa8.html)
 - [Agon Light Australia](https://agonlight.gumroad.com/)
