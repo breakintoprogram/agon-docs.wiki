@@ -133,6 +133,19 @@ Returns:
 
 - A: File error, or 0 if OK
 
+### mos_copy
+
+Copy a file on the SD card
+
+Parameters: 
+
+- HL(U): Address of filename1 (zero terminated)
+- D(E)U: Address of filename2 (zero terminated)
+
+Returns:
+
+- A: File error, or 0 if OK
+
 ### mos_mkdir
 
 Make a folder on the SD card
