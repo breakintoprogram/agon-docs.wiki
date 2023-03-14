@@ -30,15 +30,3 @@ At time of writing there are four official distributers of the Agon Light:
 - [Reinhard Schu (UK)](http://agon-light.store)
 
 Please note that the Olimex version (Agon Light 2) is lightly customised, yet still fully compatible with the original Agon Light.
-
-## What else do I need to buy?
-
-Okay, so you've ordered your Agon Light, and are wondering what else you will need to purchase.
-
-Minimum:
-- A PS/2 compatible keyboard
-- A micro USB card
-
-NB:
-- The orginal Agon Light requires a PS/2 keyboard, or a USB keyboard that supports the PS/2 protocol with a USB to PS/2 adaptor.
-- The Agon Light 2 requires a USB keyboard that supports the PS/2 protocol, or a PS/2 keyboard with a PS/2 to USB adaptor.
