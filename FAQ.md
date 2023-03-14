@@ -4,6 +4,18 @@
 
 The official hardware and software components that are part of the Quark firmware are open source, including BBC BASIC for Agon. Please check the license of any third party applications.
 
+## What else do I need to buy?
+
+Okay, so you've ordered your Agon Light, and are wondering what else you will need to purchase.
+
+Minimum:
+- A PS/2 compatible keyboard
+- A micro USB card
+
+NB:
+- The orginal Agon Light requires a PS/2 keyboard, or a USB keyboard that supports the PS/2 protocol with a USB to PS/2 adaptor.
+- The Agon Light 2 requires a USB keyboard that supports the PS/2 protocol, or a PS/2 keyboard with a PS/2 to USB adaptor.
+
 # Software
 
 ## Does AGON support CP/M?
