@@ -1,5 +1,9 @@
 # General
 
+## Are these documents available offline or in a different format?
+
+No, and there are no immediate plans on doing this to reduce the amount of time spent doing documentation.
+
 ## Is the Agon open source?
 
 The official hardware and software components that are part of the Quark firmware are open source, including BBC BASIC for Agon. Please check the license of any third party applications.
