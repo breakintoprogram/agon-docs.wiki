@@ -75,7 +75,6 @@ The following statements are not currently implemented:
 
 - ENVELOPE
 - ADVAL
-- TIME$
 
 The following statements differ from the BBC Basic standard:
 
@@ -154,6 +153,22 @@ Play a sound through the Agon Light buzzer and audio output jack
 - `Volume`: 0 (off) to -15 (full volume)
 - `Pitch`: 0 to 255
 - `Duration`: -1 to 254 (duration in 20ths of a second, -1 = play forever)
+
+### TIME$
+
+Access the ESP32 RTC data
+
+Example:
+
+```
+  10 REM CLOCK
+  20 : 
+  30 CLS
+  40 PRINT TAB(2,2); TIME$
+  50 GOTO 40
+```
+
+NB: This is a virtual string variable; at the moment only getting the time works. Setting is not yet implemented.
 
 ### VDU
 
