@@ -164,8 +164,7 @@ NB: Keyboard layouts 2 to 8 are only available in MOS 1.03
 
 Syntax:
 - `*TIME`
-- `*TIME hh mm ss`
-- `*TIME dd mm yyyy hh mm ss`
+- `*TIME yyyy mm dd hh mm ss`
 
 Set and read the ESP32 real-time clock
 
