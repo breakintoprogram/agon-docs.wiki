@@ -46,8 +46,14 @@ VDU 23, 0 is reserved for commands sent to the VDP
 - `VDU 23, 0, 4, x; y;`: Get colour of pixel at pixel position x, y
 - `VDU 23, 0, 5, channel, waveform, volume, freq; duration;`: Send a note to the VDP audio driver
 - `VDU 23, 0, 6`: Fetch the screen dimensions 
+- `VDU 23, 0, 7`: RTC control (Requires MOS 1.03 or above)
 
 Commands 2 onwards will return their data back to the eZ80 via the serial protocol
+
+## RTC control
+
+- `VDU 23, 0, 7, 0`: Read the RTC
+- `VDU 23, 0, 7, 1, y, m, d, h, m, s`: Set the RTC
 
 ## VDU 23, 1: Cursor display
 
@@ -83,6 +89,7 @@ VDU 23, 27 is reserved for the bitmap and sprite functionality
 - `VDU 23, 27, 13, x; y;`: Move current sprite to pixel position x, y
 - `VDU 23, 27, 14, x; y;`: Move current sprite by x, y pixels
 - `VDU 23, 27, 15`: Update the sprites in the GPU
+- `VDU 23, 27, 16`: Reset the sprites and clear all data (Requires MOS 1.03 or above)
 
 ## Serial Protocol
 
