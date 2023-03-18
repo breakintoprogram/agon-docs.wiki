@@ -4,11 +4,12 @@ The MOS API can be used by external applications to access MOS functionality
 
 ## Usage from Z80 assembler
 
-There are three RST instructions for accessing MOS functionality from Z80.
+There are four RST instructions for accessing MOS functionality from Z80.
 
-`RST 00h`: Reset the eZ80
-`RST 08h`: Execute a MOS command
-`RST 10h`: Output a character to the VDP
+- `RST 00h`: Reset the eZ80
+- `RST 08h`: Execute a MOS command
+- `RST 10h`: Output a single character to the VDP
+- `RST 18h`: Output a stream of characters to the VDP (MOS 1.03 or above)
 
 In addition, you will probably want to include the file `mos_api.inc` in your project. This can be found in the folder [src](https://github.com/breakintoprogram/agon-mos/tree/main/src) of project [agon-mos](https://github.com/breakintoprogram/agon-mos).
 
@@ -27,6 +28,21 @@ OSWRCH:		RST.LIS	10h			; This calls a RST in the eZ80 address space
 ```
 
 The `RST.LIS` ensures the MOS RST instructions are called regardless of the eZ80s current addressing mode
+
+```
+; Write a stream of characters to the VDP
+; HLU: Address of buffer containing data - if in 16-bit segment, U will be replaced by MB
+;  BC: Number of characters to write out, or 0 if the data is delimited
+;   A: End of data delimiter, i.e. 0 for C strings
+;
+		LD	HL, text		; Address of text
+		LD	BC, 0			; Set to 0, so length ignored...
+		LD	A, 0			; Use character in A as delimiter
+		RST.LIS	18h			; This calls a RST in the eZ80 address space
+		RET
+;
+text:		DB	"Hello World", 0
+```
 
 There is a macro in mos_api.inc for calling MOS commands - there is one parameter, the mos command number
 
@@ -255,3 +271,45 @@ Parameters:
 
 Returns: None
 
+### mos_oscli
+
+Execute a MOS command
+
+Parameters: 
+
+- HLU: Pointer the the MOS command string
+- DEU: Pointer to additional command structure
+- BCU: Number of additional commands
+
+Returns:
+
+- A: MOS error code
+
+### mos_getrtc
+
+Get a time string from the RTC (Requires MOS 1.03 or above)
+
+Parameters:
+
+- HLU: Pointer to a buffer to copy the string to (at least 32 bytes)
+
+Returns:
+
+- A: Length of time string
+
+### mos_setrtc
+
+Set the RTC (Requires MOS 1.03 or above)
+
+- HLU: Pointer to a 6-byte buffer with the time data in
+
+```
++0: Year (offset from 1980, so 1989 is 9)
++1: Month (1 to 12)
++2: Day of Month (1 to 31)
++3: Hour (0 to 23)
++4: Minute (0 to 59)
++5: Second (0 to 59)
+```
+
+Returns: None
