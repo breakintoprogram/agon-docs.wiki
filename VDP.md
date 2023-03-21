@@ -47,6 +47,7 @@ VDU 23, 0 is reserved for commands sent to the VDP
 - `VDU 23, 0, 5, channel, waveform, volume, freq; duration;`: Send a note to the VDP audio driver
 - `VDU 23, 0, 6`: Fetch the screen dimensions 
 - `VDU 23, 0, 7`: RTC control (Requires MOS 1.03 or above)
+- `VDU 23, 0, 8, delay; rate; led`: Keyboard Control (Requires MOS 1.03 or above)
 
 Commands 2 onwards will return their data back to the eZ80 via the serial protocol
 
@@ -110,6 +111,8 @@ Packets:
 - `0x04, r, g, b, index`: Pixel colour read from screen
 - `0x05, channel, success`: Audio play note acknowledgement
 - `0x06, width, height, cols, rows, colours`: Screen dimensions - width and height are words
+- `0x07, year, month, day, dayOfYear, dayOfWeek, hour, minute, second`: RTC data
+- `0x08, delay, rate, led`: Keyboard status - delay and rate are words
 
 ## Keyboard
 
