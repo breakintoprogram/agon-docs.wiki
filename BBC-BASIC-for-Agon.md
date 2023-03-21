@@ -55,7 +55,13 @@ Execute an OSBYTE command.
 
 The only OSBYTE commands supported at the moment are:
 
-- &13: Wait for vertical blank retrace
+- 19: Wait for vertical blank retrace
+
+And from MOS 1.03 or above
+
+- 11: Set keyboard repeat delay in ms (250, 500, 750 or 1000)
+- 12: Set keyboard repeat rate ins ms (between 33 and 500ms)
+- 118: Set keyboard LED (Bit 0: Scroll Lock, Bit 1: Caps Lock, Bit 2: Num Lock) - does not currently change status, just the LED
 
 ### VERSION
 
