@@ -22,6 +22,8 @@ The VDU command is a work-in-progress with a handful of mappings implemented.
 - `VDU 11`: Cursor up
 - `VDU 12`: CLS
 - `VDU 13`: Carriage return
+- `VDU 14`: Page mode ON (VDP 1.03 RC2 or greater)
+- `VDU 15`: Page mode OFF (VDP 1.03 RC2 or greater)
 - `VDU 16`: CLG
 - `VDU 17 colour`: COLOUR colour
 - `VDU 18, mode, colour`: GCOL mode, colour
