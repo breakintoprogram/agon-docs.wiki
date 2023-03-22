@@ -30,15 +30,23 @@ RUN
 MOS implements a line editor that can also be used by third-party apps like BBC BASIC.
 
 It implements the following functionality:
+
 - Cursor keys to navigate within the block of text in the line (UP and DOWN for multi-line edits)
 - Backspace to delete the character to the left of the current line
 - Text is inserted at the current cursor position
 - Escape is used to quit the editor without entering the text
 - Enter is used to submit the line to the calling application (BBC BASIC, MOS command line, etc)
 
-And for MOS 1.03 onwards:
+And from MOS 1.03 RC1 onwards:
+
 - Cursoring left and right off the edge of the screen will wrap the cursor to the adjacent line
 - Home and End keys will cursor to the start and end of the text being edited
+
+And from MOS 1.03 RC2:
+
+- Backspace now wraps correctly when backspacing off the left-hand side of the screen
+- Pressing the UP arrow key when the buffer is empty will retrieve the last entered command
+- Pressing CTRL+N will switch to paged mode, CTRL+O will switch it off. Screen will pause after scrolling a page. Press SHIFT to continue
 
 ## Soft Boot
 
