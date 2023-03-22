@@ -50,7 +50,11 @@ And from MOS 1.03 RC2:
 
 ## Soft Boot
 
-Press CTRL+ALT+DEL to soft-boot the Z80. Note that this assumes that MOS is still talking to the ESP32.
+Press CTRL+ALT+DEL to soft-boot the Z80 (CTRL+SHIFT+ESC for MOS 1.02 or earlier)
+
+NB:
+
+- This assumes that MOS is still talking to the ESP32
 
 ## MOS Commands
 
