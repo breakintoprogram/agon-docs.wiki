@@ -51,6 +51,10 @@ VDU 23, 0 is reserved for commands sent to the VDP
 
 Commands 2 onwards will return their data back to the eZ80 via the serial protocol
 
+NB:
+
+- From MOS 1.03 RC2, these are indexed from 128, not 0. For example, `VDU 23, 0, 130` to request the cursor position.
+
 ## RTC control
 
 - `VDU 23, 0, 7, 0`: Read the RTC
