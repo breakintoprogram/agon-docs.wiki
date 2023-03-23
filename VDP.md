@@ -8,7 +8,7 @@ The VDP is the Agon's Visual Display Processor. It is responsible for:
 
 It runs on the ESP32 co-processor and uses the FabGL library to support those functions.
 
-At a higher level, its input is a byte stream from the eZ80F92 main CPU (over an internal high-speed UART connection @ 384,000 baud). This stream contains a mixture of text and control characters. These control characters are mapped to the BBC BASIC VDU control characters, a choice made as BBC BASIC for Agon is the pre-installed programming language of Agon.
+At a higher level, its input is a byte stream from the eZ80F92 main CPU over an internal high-speed UART connection @ 1,152,000 baud (384,000 baud for versions of MOS/VPD prior to 1.03). This stream contains a mixture of text and control characters. These control characters are mapped to the BBC BASIC VDU control characters, a choice made as BBC BASIC for Agon is the pre-installed programming language of Agon.
 
 The ESP32 also outputs data back to the eZ80F92, for example keyboard data and screen information via a custom serial protocol.
 
