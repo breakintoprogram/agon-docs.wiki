@@ -313,3 +313,14 @@ Set the RTC (Requires MOS 1.03 or above)
 ```
 
 Returns: None
+
+### mos_setintvector
+
+Set an interrupt vector (Requires MOS 1.03 or above)
+
+- A: Interrupt vector number to set
+- HL(U): Address of new interrupt vector
+
+Returns:
+
+- HLU: Address of the previous interrupt vector
