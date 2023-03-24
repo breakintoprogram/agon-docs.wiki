@@ -318,7 +318,7 @@ Returns: None
 
 Set an interrupt vector (Requires MOS 1.03 or above)
 
-- A: Interrupt vector number to set
+- E: Interrupt vector number to set
 - HL(U): Address of new interrupt vector
 
 Returns:
