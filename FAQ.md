@@ -40,6 +40,10 @@ The AGON comes pre-shipped with BASIC as it is a good language to start coding w
 - Assembly Language (either via inline assembler or external assembler)
 - C (via ZDS tools)
 
+## Are there any simple BBC BASIC examples?
+
+Your AGON may have a tests folder with some BBC BASIC examples; if it doesn't, they can be [found here](https://github.com/breakintoprogram/agon-bbc-basic/tree/main/tests).
+
 ## Can you code feature {x}?
 
 All suggestions are welcome, though the developers will be concentrating on key features. If we think your idea has legs, we'll add it to the pile.
