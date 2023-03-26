@@ -46,7 +46,7 @@ And from MOS 1.03 RC2:
 
 - Backspace now wraps correctly when backspacing off the left-hand side of the screen
 - Pressing the UP arrow key when the buffer is empty will retrieve the last entered command
-- Pressing CTRL+N will switch to paged mode, CTRL+O will switch it off. Screen will pause after scrolling a page. Press SHIFT to continue
+- Pressing CTRL+N will switch to paged mode, CTRL+O will switch it off. Screen will pause after scrolling a page. Press SHIFT to continue, or ESC to break out. Paged mode should work with any application including BBC BASIC.
 
 ## Soft Boot
 
