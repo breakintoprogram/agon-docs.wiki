@@ -24,7 +24,10 @@ Parameters:
 
 - A: MOS command number to execute
 
-NB: There is a macro in mos_api.inc with EQUs for all the MOS commands
+NB:
+
+- There is a macro in mos_api.inc with EQUs for all the MOS commands
+- Other MOS-command dependant parameters may be required
 
 Macro:
 
