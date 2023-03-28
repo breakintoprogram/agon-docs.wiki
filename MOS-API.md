@@ -359,8 +359,8 @@ Returns: None
 Set an interrupt vector (Requires MOS 1.03 or above)
 
 - E: Interrupt vector number to set
-- HL(U): Address of new interrupt vector
+- HLU: Address of new interrupt vector (24-bit pointer)
 
 Returns:
 
-- HLU: Address of the previous interrupt vector
+- HLU: Address of the previous interrupt vector (24-bit pointer)
