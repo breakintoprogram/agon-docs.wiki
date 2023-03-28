@@ -13,11 +13,51 @@ There are four RST instructions for accessing MOS functionality from Z80.
 
 In addition, you will probably want to include the file `mos_api.inc` in your project. This can be found in the folder [src](https://github.com/breakintoprogram/agon-mos/tree/main/src) of project [agon-mos](https://github.com/breakintoprogram/agon-mos).
 
-## Examples
+NB:
 
-Include the file mos_api.inc in your project.
-As the MOS code is in the eZ80 FLASH ROM from address zero, care must be takn when running code in compatibility mode within a 64K segment.
-For example, BBC BASIC for AGON uses the following code for outputting a character to the VDP
+- Include the file mos_api.inc in your project
+- The `RST.LIS` ensures the MOS RST instructions are called regardless of the eZ80s current addressing mode
+
+### RST 08h: Execute a MOS command
+
+Parameters:
+
+- A: MOS command number to execute
+
+NB: There is a macro in mos_api.inc with EQUs for all the MOS commands
+
+Macro:
+
+```
+;
+; Macro for calling the API
+; Parameters:
+; - function: One of the function numbers listed above
+;
+MOSCALL:	MACRO	function
+		LD	A, function
+		RST.LIS	08h
+		ENDMACRO 	
+```
+
+Example:
+
+```
+; OSRDCH: Read a character in from the ESP32 keyboard handler
+;
+OSRDCH:		MOSCALL	mos_getkey
+		OR	A 		
+		JR	Z, OSRDCH		; Loop until key is pressed
+		RET
+```
+
+### RST 10h: Output a single character to the VDP
+
+Parameters:
+
+- A: Character to output
+
+Example:
 
 ```
 ; OSWRCH: Write a character out to the ESP32 VDU handler via the MOS
@@ -27,7 +67,15 @@ OSWRCH:		RST.LIS	10h			; This calls a RST in the eZ80 address space
 		RET
 ```
 
-The `RST.LIS` ensures the MOS RST instructions are called regardless of the eZ80s current addressing mode
+### RST 18h: Output a stream of characters to the VPD (MOS 1.03 or above)
+
+Parameters:
+
+- HL: Address of the data stream (16-bit for Z80 mode, 24-bit for ADL mode)
+- BC: Length of stream (or 0 if the stream is limited)
+- A: Stream delimiter (if BC=0)
+
+Example:
 
 ```
 ; Write a stream of characters to the VDP
@@ -42,17 +90,6 @@ The `RST.LIS` ensures the MOS RST instructions are called regardless of the eZ80
 		RET
 ;
 text:		DB	"Hello World", 0
-```
-
-There is a macro in mos_api.inc for calling MOS commands - there is one parameter, the mos command number
-
-```
-; OSRDCH: Read a character in from the ESP32 keyboard handler
-;
-OSRDCH:		MOSCALL	mos_getkey
-		OR	A 		
-		JR	Z, OSRDCH		; Loop until key is pressed
-		RET
 ```
 
 ## MOS commands
