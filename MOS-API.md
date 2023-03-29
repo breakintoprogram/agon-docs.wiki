@@ -391,6 +391,8 @@ Parameters:
     - Bit 4: Set to enable transmit complete interrupt
 ```
 
+To handle the received interrupts, you will need to assign a handler to UART1's interrupt vector (0x1A).
+
 Returns:
 
 - A: Error code (always 0)
