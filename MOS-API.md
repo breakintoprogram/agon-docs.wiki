@@ -379,11 +379,16 @@ Parameters:
 
 ```
 +0: Baud rate (24-bit, little endian)
-+3: Data bits
-+4: Stop bits
-+5: Parity bits
++3: Data bits (5, 6, 7 or 8)
++4: Stop bits (1 or 2)
++5: Parity bits (0: None, 1: Odd, 3: Even)
 +6: Flow control (0: None, 1: Hardware)
 +7: Enabled interrupts
+    - Bit 0: Set to enable received data interrupt
+    - Bit 1: Set to enable transmit data interrupt
+    - Bit 2: Set to enable line status change interrupt
+    - Bit 3: Set to enable modem status change interrupt
+    - Bit 4: Set to enable transmit complete interrupt
 ```
 
 Returns:
