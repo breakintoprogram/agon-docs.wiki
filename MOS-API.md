@@ -103,7 +103,7 @@ See mos_api.asm for implementation
 
 The following MOS commands are supported
 
-### mos_getkey
+### 0x00: mos_getkey
 
 Read a keypress from the VDP
 
@@ -112,7 +112,7 @@ Parameters: None
 Returns:
 - A: The keycode of the character pressed
 
-### mos_load
+### 0x01: mos_load
 
 Load a file from SD card
 
@@ -125,7 +125,7 @@ Returns:
 - A: File error, or 0 if OK
 - F: Carry reset if no room for file, otherwise set
 
-### mos_save
+### 0x02: mos_save
 
 Save a file to SD card
 
@@ -140,7 +140,7 @@ Returns:
 - A: File error, or 0 if OK
 - F: Carry set
 
-### mos_cd
+### 0x03: mos_cd
 
 Change current directory on the SD card
 
@@ -152,7 +152,7 @@ Returns:
 
 - A: File error, or 0 if OK
 
-### mos_dir
+### 0x04: mos_dir
 
 List SD card folder contents
 
@@ -164,7 +164,7 @@ Returns:
 
 - A: File error, or 0 if OK
 
-### mos_del
+### 0x05: mos_del
 
 Delete a file or folder from the SD card
 
@@ -176,7 +176,7 @@ Returns:
 
 - A: File error, or 0 if OK
 
-### mos_ren
+### 0x06: mos_ren
 
 Rename a file on the SD card
 
@@ -189,7 +189,128 @@ Returns:
 
 - A: File error, or 0 if OK
 
-### mos_copy
+### 0x07: mos_mkdir
+
+Make a folder on the SD card
+
+Parameters: 
+
+- HL(U): Address of path (zero terminated)
+
+Returns:
+
+- A: File error, or 0 if OK
+
+### 0x08: mos_sysvars
+
+Fetch a pointer to the system variables
+
+Parameters: None
+
+Returns:
+
+- IXU: Pointer to the MOS system variable area (this is always 24 bit)
+
+### 0x09: mos_editline
+
+Invoke the line editor
+
+Parameters: 
+
+- HL(U): Address of the buffer
+- BC(U): Buffer length
+- E: 0 to not clear buffer, 1 to clear
+
+Returns:
+- A: Key that was used to exit the input loop (CR=13, ESC=27)
+
+### 0x0A: mos_fopen
+
+Get a file handle
+
+Parameters: 
+
+- HL(U): Address of filename (zero terminated)
+- C: Mode
+
+Returns:
+- A: Filehandle, or 0 if couldn't open
+
+Mode can be one of: fa_read, fa_write, fa_open_existing, fa_create_new, fa_create_always, fa_open_always or fa_open_append
+
+### 0x0B: mos_fclose
+
+Close a file handle
+
+Parameters: 
+
+- C: Filehandle, or 0 to close all open files
+
+Returns:
+
+- A: Number of files still open
+
+### 0x0C: mos_fgetc
+
+Get a character from an open file
+
+Parameters: 
+
+- C: Filehandle
+
+Returns:
+- A: Character read
+- F: C set if last character in file, otherwise NC
+
+### 0x0D: mos_fputc
+
+Write a character to an open file
+
+Parameters: 
+
+- C: Filehandle
+- B: Character to write
+
+Returns: None
+
+### 0x0E: mos_feof
+
+Check for end of file
+
+Parameters: 
+
+- C: Filehandle
+
+Returns:
+- A: 1 if at end of file, otherwise 0
+
+### 0x0F: mos_getError
+
+Copy an error string to a buffer
+
+Parameters: 
+
+- E: The error code
+- HL(U): Address of buffer to copy message into
+- BC(U): Size of buffer
+
+Returns: None
+
+### 0x10: mos_oscli
+
+Execute a MOS command
+
+Parameters: 
+
+- HLU: Pointer the the MOS command string
+- DEU: Pointer to additional command structure
+- BCU: Number of additional commands
+
+Returns:
+
+- A: MOS error code
+
+### 0x11: mos_copy
 
 Copy a file on the SD card
 
@@ -204,128 +325,7 @@ Returns:
 
 NB: Requires MOS 1.03 or greater
 
-### mos_mkdir
-
-Make a folder on the SD card
-
-Parameters: 
-
-- HL(U): Address of path (zero terminated)
-
-Returns:
-
-- A: File error, or 0 if OK
-
-### mos_sysvars
-
-Fetch a pointer to the system variables
-
-Parameters: None
-
-Returns:
-
-- IXU: Pointer to the MOS system variable area (this is always 24 bit)
-
-### mos_editline
-
-Invoke the line editor
-
-Parameters: 
-
-- HL(U): Address of the buffer
-- BC(U): Buffer length
-- E: 0 to not clear buffer, 1 to clear
-
-Returns:
-- A: Key that was used to exit the input loop (CR=13, ESC=27)
-
-### mos_fopen
-
-Get a file handle
-
-Parameters: 
-
-- HL(U): Address of filename (zero terminated)
-- C: Mode
-
-Returns:
-- A: Filehandle, or 0 if couldn't open
-
-Mode can be one of: fa_read, fa_write, fa_open_existing, fa_create_new, fa_create_always, fa_open_always or fa_open_append
-
-### mos_fclose
-
-Close a file handle
-
-Parameters: 
-
-- C: Filehandle, or 0 to close all open files
-
-Returns:
-
-- A: Number of files still open
-
-### mos_fgetc
-
-Get a character from an open file
-
-Parameters: 
-
-- C: Filehandle
-
-Returns:
-- A: Character read
-- F: C set if last character in file, otherwise NC
-
-### mos_fputc
-
-Write a character to an open file
-
-Parameters: 
-
-- C: Filehandle
-- B: Character to write
-
-Returns: None
-
-### mos_feof
-
-Check for end of file
-
-Parameters: 
-
-- C: Filehandle
-
-Returns:
-- A: 1 if at end of file, otherwise 0
-
-### mos_getError
-
-Copy an error string to a buffer
-
-Parameters: 
-
-- E: The error code
-- HL(U): Address of buffer to copy message into
-- BC(U): Size of buffer
-
-Returns: None
-
-### mos_oscli
-
-Execute a MOS command
-
-Parameters: 
-
-- HLU: Pointer the the MOS command string
-- DEU: Pointer to additional command structure
-- BCU: Number of additional commands
-
-Returns:
-
-- A: MOS error code
-
-### mos_getrtc
+### 0x12: mos_getrtc
 
 Get a time string from the RTC (Requires MOS 1.03 or above)
 
@@ -337,9 +337,11 @@ Returns:
 
 - A: Length of time string
 
-### mos_setrtc
+### 0x13: mos_setrtc
 
 Set the RTC (Requires MOS 1.03 or above)
+
+Parameters:
 
 - HLU: Pointer to a 6-byte buffer with the time data in
 
@@ -354,9 +356,11 @@ Set the RTC (Requires MOS 1.03 or above)
 
 Returns: None
 
-### mos_setintvector
+### 0x14: mos_setintvector
 
 Set an interrupt vector (Requires MOS 1.03 or above)
+
+Parameters:
 
 - E: Interrupt vector number to set
 - HLU: Address of new interrupt vector (24-bit pointer)
@@ -364,3 +368,50 @@ Set an interrupt vector (Requires MOS 1.03 or above)
 Returns:
 
 - HLU: Address of the previous interrupt vector (24-bit pointer)
+
+### 0x15: mos_uopen
+
+Open UART1 (Requires MOS 1.03 RC3 or above)
+
+Parameters:
+
+- IXU: Pointer to a UART struct
+
+```
++0: Baud rate (24-bit, little endian)
++3: Data bits
++4: Stop bits
++5: Parity bits
++6: Flow control (0: None, 1: Hardware)
++7: Enabled interrupts
+```
+
+Returns:
+
+- A: Error code (always 0)
+
+### 0x16: mos_oclose
+
+Close UART1 (Requires MOS 1.03 RC3 or above)
+
+### 0x17: mos_ugetc
+
+Read a character from UART1 (Requires MOS 1.03 RC3 or above)
+
+Returns:
+
+- A: The character read
+- F: C if successful, NC if the UART is closed
+
+### 0x18: mos_uputc
+
+Write a character to UART1 (Requires MOS 1.03 RC3 or above)
+
+Parameters:
+
+- C: The character to write
+
+Returns:
+
+- F: C if successful, NC if the UART is closed
+
