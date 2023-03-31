@@ -62,6 +62,12 @@ The main differences are:
 
 And there are some minor revisions to discrete components on the board. Other than that, it is functionally identical to the original Agon Light design.
 
+### Can you recommend a PS/2 keyboard?
+
+Sure, there's a crowd-sourced spreadsheet [here](https://docs.google.com/spreadsheets/d/1-6_sz6l-vJW5rFg3M0Y6bwC0hmFS7U6PPNjIZ9plrM8/edit?fbclid=IwAR0SBuM-oCywGE7Km6PupIWpiKnQNXIHQ2hD7iSDo5T7b_LTHXX0JNEe3Fw#gid=0) with a list of known working keyboards.
+
+If you have one, and it's not on the list, then please feel free to add an entry.
+
 ## Can you add support for hardware {x}?
 
 All suggestions are welcome. If we think your idea has legs, we'll add it to the pile.
