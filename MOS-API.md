@@ -397,7 +397,7 @@ Returns:
 
 - A: Error code (always 0)
 
-### 0x16: mos_oclose
+### 0x16: mos_uclose
 
 Close UART1 (Requires MOS 1.03 RC3 or above)
 
