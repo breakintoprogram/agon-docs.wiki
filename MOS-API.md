@@ -422,3 +422,87 @@ Returns:
 
 - F: C if successful, NC if the UART is closed
 
+## FatFS commands
+
+In addition to the MOS commands, it is possible to access FatFS at a lower level
+
+### 0x80: ffs_fopen
+
+Open a file (Requires MOS 1.04 RC4 or above)
+
+Parameters:
+
+- HL(U): Pointer to an empty FIL structure
+- DE(U): Pointer to a C (zero-terminated) filename string
+- C: File open mode
+
+Returns:
+
+- A: FRESULT
+
+### 0x81: ffs_fclose
+
+Close a file (Requires MOS 1.04 RC4 or above)
+
+Parameters:
+
+- HL(U): Pointer to a FIL structure
+
+Returns:
+
+- A: FRESULT
+
+### 0x82: ffs_fread
+
+Read from a file (Requires MOS 1.04 RC4 or above)
+
+Parameters:
+
+- HL(U): Pointer to a FIL structure
+- DE(U): Pointer to a buffer to store the data in
+- BC(U): Number of bytes to read (typically the size of the buffer)
+
+Returns:
+
+- BC(U): Number of bytes read
+- A: FRESULT
+
+### 0x83: ffs_fwrite
+
+Write to a file (Requires MOS 1.04 RC4 or above)
+
+Parameters:
+
+- HL(U): Pointer to a FIL structure
+- DE(U): Pointer to a buffer to read the data from
+- BC(U): Number of bytes to write (typically the size of the buffer)
+
+Returns:
+
+- BC(U): Number of bytes written
+- A: FRESULT
+
+### 0x8E: ffs_feof
+
+Detect end of file (Requires MOS 1.04 RC4 or above)
+
+Parameters:
+
+- HL(U): Pointer to a FIL structure
+
+Returns:
+
+- A: 1 if at the end of the file, otherwise 0
+
+### 0x96: ffs_stat
+
+Get file information (Requires MOS 1.04 RC4 or above)
+
+Parameters:
+
+- HL(U): Pointer to a FILINFO structure
+- DE(U): Pointer to a C (zero-terminated) filename string
+
+Returns:
+
+- A: FRESULT
