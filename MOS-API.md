@@ -503,21 +503,22 @@ Returns:
 Example:
 
 ```
-			LD	HL, fil			; FIL buffer
-			LD	DE, s_FILENAME		; Filename (0 terminated)
-			LD	C, fa_read		; Mode
-			MOSCALL	ffs_fopen		; Open the file
-			LD	DE, buffer		; Where to store the read file
-			LD	BC, 256			; Number of bytes to read
-			MOSCALL	ffs_fread		; Read the data in
-			PUSH	BC			; Preserve number of bytes read for subsequent write operation
-			MOSCALL	ffs_fclose		; Close the file
-			POP	BC			; BC: Number of bytes read
+			LD	HL, fil				; FIL buffer
+			LD	DE, s_FILENAME			; Filename (0 terminated)
+			LD	C, fa_read			; Mode
+			MOSCALL	ffs_fopen			; Open the file
+			LD	DE, buffer			; Where to store the read file
+			LD	BC, 256				; Number of bytes to read
+			MOSCALL	ffs_fread			; Read the data in
+			PUSH	BC				; Preserve number of bytes read for subsequent write operation
+			MOSCALL	ffs_fclose			; Close the file
+			POP	BC				; BC: Number of bytes read
 			RET 
 
-s_FILENAME:		DB	"example.txt", 0	; The file to read
+s_FILENAME:		DB	"example.txt", 0		; The file to read
 
-fil:			DS	FIL_SIZE		; FIL buffer (defined in mos_api.inc)
+fil:			DS	FIL_SIZE			; FIL buffer (defined in mos_api.inc)
+buffer:			DS	256				; Buffer for storing read data
 ```
 
 ### 0x81: ffs_fclose
@@ -571,6 +572,25 @@ Returns:
 
 - BC(U): Number of bytes written
 - A: FRESULT
+
+Example:
+
+```
+			LD	HL, fil				; FIL buffer
+			LD	DE, s_FILENAME			; Filename (0 terminated)
+			LD	C, fa_write | fa_create_always	; Mode
+			MOSCALL	ffs_fopen			; Open the file
+			LD	DE, buffer			; Location of data to write
+			LD	BC, 256				; Number of bytes to write
+			MOSCALL	ffs_write			; Write the data
+			MOSCALL	ffs_fclose			; Close the file
+			RET 
+
+s_FILENAME:		DB	"example.txt", 0		; The file to read
+
+fil:			DS	FIL_SIZE			; FIL buffer (defined in mos_api.inc)
+buffer:			DS	256				; Buffer containing data to write out
+```
 
 ### 0x8E: ffs_feof
 
