@@ -494,9 +494,31 @@ Parameters:
 - DE(U): Pointer to a C (zero-terminated) filename string
 - C: File open mode
 
+Preserves: HL(U), DE(U), C
+
 Returns:
 
 - A: FRESULT
+
+Example:
+
+```
+			LD	HL, fil			; FIL buffer
+			LD	DE, s_FILENAME		; Filename (0 terminated)
+			LD	C, fa_read		; Mode
+			MOSCALL	ffs_fopen		; Open the file
+			LD	DE, buffer		; Where to store the read file
+			LD	BC, 256			; Number of bytes to read
+			MOSCALL	ffs_fread		; Read the data in
+			PUSH	BC			; Preserve number of bytes read for subsequent write operation
+			MOSCALL	ffs_fclose		; Close the file
+			POP	BC			; BC: Number of bytes read
+			RET 
+
+s_FILENAME:		DB	"example.txt", 0	; The file to read
+
+fil:			DS	FIL_SIZE		; FIL buffer (defined in mos_api.inc)
+```
 
 ### 0x81: ffs_fclose
 
@@ -506,9 +528,13 @@ Parameters:
 
 - HL(U): Pointer to a FIL structure
 
+Preserves: HL(U)
+
 Returns:
 
 - A: FRESULT
+
+See ffs_fopen for an example
 
 ### 0x82: ffs_fread
 
@@ -520,10 +546,14 @@ Parameters:
 - DE(U): Pointer to a buffer to store the data in
 - BC(U): Number of bytes to read (typically the size of the buffer)
 
+Preserves: HL(U), DE(U)
+
 Returns:
 
 - BC(U): Number of bytes read
 - A: FRESULT
+
+See ffs_fopen for an example
 
 ### 0x83: ffs_fwrite
 
@@ -534,6 +564,8 @@ Parameters:
 - HL(U): Pointer to a FIL structure
 - DE(U): Pointer to a buffer to read the data from
 - BC(U): Number of bytes to write (typically the size of the buffer)
+
+Preserves: HL(U), DE(U)
 
 Returns:
 
@@ -548,6 +580,8 @@ Parameters:
 
 - HL(U): Pointer to a FIL structure
 
+Preserves: HL(U)
+
 Returns:
 
 - A: 1 if at the end of the file, otherwise 0
@@ -560,6 +594,8 @@ Parameters:
 
 - HL(U): Pointer to a FILINFO structure
 - DE(U): Pointer to a C (zero-terminated) filename string
+
+Preserves: HL(U), DE(U)
 
 Returns:
 
