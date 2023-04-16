@@ -28,7 +28,7 @@ At time of writing there are six official distributers of the Agon Light:
 - [The Pi Hut](https://thepihut.com/products/agonlight2-z80-bbc-basic-retro-single-board-computer)
 - [Olimex Ltd](https://www.olimex.com/Products/Retro-Computers/AgonLight2/open-source-hardware)
 - [PCBWay](https://www.pcbway.com/project/gifts_detail/Agon_light_3f7ffaa8.html)
-- [Agon Light Australia](https://agonlight.gumroad.com/)
+- [Agon Light Australia](https://agonlight.au)
 - [Agon Light Store (UK)](http://agon-light.store)
 
 Please note that the Olimex version (Agon Light 2) is lightly customised, yet still fully compatible with the original Agon Light.
