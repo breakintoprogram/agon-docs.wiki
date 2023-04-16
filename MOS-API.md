@@ -510,7 +510,7 @@ Example:
 			LD	DE, buffer			; Where to store the read file
 			LD	BC, 256				; Number of bytes to read
 			MOSCALL	ffs_fread			; Read the data in
-			PUSH	BC				; Preserve number of bytes read for subsequent write operation
+			PUSH	BC				; Preserve number of bytes read
 			MOSCALL	ffs_fclose			; Close the file
 			POP	BC				; BC: Number of bytes read
 			RET 
