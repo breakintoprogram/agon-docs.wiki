@@ -117,8 +117,8 @@ Syntax: `COLOUR c`
 
 Change the the current text output colour
 
-- If c is between 0 and 79, the foreground text colour will be set
-- If c is between 128 and 207, the background text colour will be set
+- If c is between 0 and 63, the foreground text colour will be set
+- If c is between 128 and 191, the background text colour will be set
 
 The following two commands are only applicable to paletted modes with less than 64 colours.
 
