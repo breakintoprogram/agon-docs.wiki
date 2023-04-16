@@ -504,7 +504,7 @@ Example:
 
 ```
 			LD	HL, fil				; FIL buffer
-			LD	DE, s_FILENAME			; Filename (0 terminated)
+			LD	DE, filename			; Filename (0 terminated)
 			LD	C, fa_read			; Mode
 			MOSCALL	ffs_fopen			; Open the file
 			LD	DE, buffer			; Where to store the read file
@@ -515,7 +515,7 @@ Example:
 			POP	BC				; BC: Number of bytes read
 			RET 
 
-s_FILENAME:		DB	"example.txt", 0		; The file to read
+filename:		DB	"example.txt", 0		; The file to read
 
 fil:			DS	FIL_SIZE			; FIL buffer (defined in mos_api.inc)
 buffer:			DS	256				; Buffer for storing read data
@@ -577,7 +577,7 @@ Example:
 
 ```
 			LD	HL, fil				; FIL buffer
-			LD	DE, s_FILENAME			; Filename (0 terminated)
+			LD	DE, filename			; Filename (0 terminated)
 			LD	C, fa_write | fa_create_always	; Mode
 			MOSCALL	ffs_fopen			; Open the file
 			LD	DE, buffer			; Location of data to write
@@ -586,7 +586,7 @@ Example:
 			MOSCALL	ffs_fclose			; Close the file
 			RET 
 
-s_FILENAME:		DB	"example.txt", 0		; The file to read
+filename:		DB	"example.txt", 0		; The file to read
 
 fil:			DS	FIL_SIZE			; FIL buffer (defined in mos_api.inc)
 buffer:			DS	256				; Buffer containing data to write out
@@ -620,3 +620,16 @@ Preserves: HL(U), DE(U)
 Returns:
 
 - A: FRESULT
+
+Example:
+
+```
+			LD	HL, filinfo			; FILINFO buffer
+			LD	DE, filename			; Filename (0 terminated)
+			MOSCALL	ffs_stat
+			RET
+
+filename:		DB	"example.txt", 0		; The file to read
+
+filinfo:		DS	FILINFO_SIZE			; FILINFO buffer (defined in mos_api.inc)
+```
