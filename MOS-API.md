@@ -238,6 +238,8 @@ Returns:
 
 Mode can be one of: fa_read, fa_write, fa_open_existing, fa_create_new, fa_create_always, fa_open_always or fa_open_append
 
+NB: If you open the file using mos_fopen, you must close it using mos_fclose, not ffs_api_fclose
+
 ### 0x0B: mos_fclose
 
 Close a file handle
@@ -421,6 +423,62 @@ Parameters:
 Returns:
 
 - F: C if successful, NC if the UART is closed
+
+### 0x19: mos_getfil
+
+Get a pointer to a FIL structure in MOS (Requires MOS 1.03 RC4 or above)
+
+Parameters:
+
+- C: Filehandle
+
+Returns:
+
+- HLU: 24-bit pointer to a FIL structure (in MOS RAM)
+
+### 0x1A: mos_fread
+
+Read a block of data from a file (Requires MOS 1.03 RC4 or above)
+
+Parameters:
+
+- C: Filehandle
+- HLU: Pointer to a buffer to read the data into
+- DEU: Number of bytes to read
+
+Returns:
+
+- DEU: Number of bytes read
+
+### 0x1B: mos_fwrite
+
+Write a block of data to a file (Requires MOS 1.03 RC4 or above)
+
+Parameters:
+
+- C: Filehandle
+- HLU: Pointer to a buffer that contains the data to write 
+- DEU: Number of bytes to write out
+
+Returns:
+
+- DEU: Number of bytes written
+
+### 0x1C: mos_flseek
+
+Move the read/write pointer in a file (Requires MOS 1.03 RC4 or above)
+
+Parameters:
+
+- C: Filehandle
+- HLU: Least significant 3 bytes of the offset from the start of the file
+- E: Most significant byte of the offset (set to 0 for files < 16MB)
+
+Returns:
+
+- A: FRESULT
+
+***
 
 ## FatFS commands
 
