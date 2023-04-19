@@ -37,7 +37,7 @@ If you have already configured the Arduino IDE for Agon then you can skip this s
 
 If you do not have the Zilog cable then the order in which you do things is especially important. Update the MOS first. If you update the VDP first, you will not be able to update MOS using the Agon MOS Flash Upgrader due to changes in the MOS.
 
-### Update the MOS
+#### 1. Update the MOS
 
 1. Mount the microSD card in your PC and create a directory call `mos` in the root directory if one does not already exist. Copy flash.bin to this directory
 2. Copy MOS.bin to the root directory
@@ -50,14 +50,14 @@ If you do not have the Zilog cable then the order in which you do things is espe
 
 Once this has succeeded the Agon will not work properly until you upgrade VDP.
 
-### Update BBC BASIC
+#### 2. Update BBC BASIC
 
 1. Power the Agon off
 2. Remove the SD card and return to your PC
 2. Copy bbcbasic.bin to the root directory, overwriting any existing file
 3. Eject the SD card and return it to the Agon
 
-### Update the VDP
+#### 3. Update the VDP
 
 1. Create a folder called video and unzip the VDP source code inside this new folder
 2. Open video.ino in the Arduino IDE
