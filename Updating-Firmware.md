@@ -17,19 +17,21 @@ This has been tested on:
 
 There are reported compatibility issues with the Arduino IDE / ESPTools running on MacOS, so your actual mileage may vary on Apple hardware
 
-### You will need
+###Prerequisites
+
+#### You will need
 
 - A USB cable (the one you are using to power the Agon is probably fine, as long as it supports data as well as power, which most do)
 - An SD card (the one you are using in the Agon)
 
-### Download the following components to your PC
+#### Download the following components to your PC
 
 - [MOS 1.03 binary](https://github.com/breakintoprogram/agon-mos/releases/download/v1.03/MOS.bin)
 - [VDP 1.03 source code](https://github.com/breakintoprogram/agon-vdp/archive/refs/tags/v1.03.zip)
 - [BBC BASIC 1.04 binary](https://github.com/breakintoprogram/agon-bbc-basic/releases/download/v1.04/bbcbasic.bin)
 - [Agon MOS Flash Upgrader](https://github.com/envenomator/agon-flash/releases/download/v1.2/flash.bin)
 
-### Configure the Arduino IDE
+#### Configure the Arduino IDE
 
 If you have already configured the Arduino IDE for Agon then you can skip this step, otherwise follow the instructions here: [Arduino IDE Settings](https://github.com/breakintoprogram/agon-vdp#arduino-ide-settings)
 
