@@ -17,7 +17,7 @@ This has been tested on:
 
 There are reported compatibility issues with the Arduino IDE / ESPTools running on MacOS, so your actual mileage may vary on Apple hardware
 
-###Prerequisites
+### Prerequisites
 
 #### You will need
 
