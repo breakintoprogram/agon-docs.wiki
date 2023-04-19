@@ -39,31 +39,31 @@ If you do not have the Zilog cable then the order in which you do things is espe
 
 #### 1. Update the MOS
 
-1. Mount the microSD card in your PC and create a directory call `mos` in the root directory if one does not already exist. Copy flash.bin to this directory
-2. Copy MOS.bin to the root directory
-3. Unmount the microSD card and insert it in your Agon
-4. Power the Agon on
-5. Type `*BYE` to quit BBC BASIC
-6. Type `CD ..` to return to root directory (adjust depending on your path)
-7. Type `FLASH MOS.bin 0x81E397C9`
-8. Power off
+a. Mount the microSD card in your PC and create a directory call `mos` in the root directory if one does not already exist. Copy flash.bin to this directory
+b. Copy MOS.bin to the root directory
+c. Unmount the microSD card and insert it in your Agon
+d. Power the Agon on
+e. Type `*BYE` to quit BBC BASIC
+f. Type `CD ..` to return to root directory (adjust depending on your path)
+g. Type `FLASH MOS.bin 0x81E397C9`
+h. Power off
 
 Once this has succeeded the Agon will not work properly until you upgrade VDP.
 
 #### 2. Update BBC BASIC
 
-1. Power the Agon off
-2. Remove the SD card and return to your PC
-2. Copy bbcbasic.bin to the root directory, overwriting any existing file
-3. Eject the SD card and return it to the Agon
+a. Power the Agon off
+b. Remove the SD card and return to your PC
+c. Copy bbcbasic.bin to the root directory, overwriting any existing file
+d. Eject the SD card and return it to the Agon
 
 #### 3. Update the VDP
 
-1. Create a folder called video and unzip the VDP source code inside this new folder
-2. Open video.ino in the Arduino IDE
-3. Connect the Agon to the computer using your USB cable
-4. Identify the port and set it in the Arduino IDE
-5. Now select Upload from the Sketch menu
+a. Create a folder called video and unzip the VDP source code inside this new folder
+b. Open video.ino in the Arduino IDE
+c. Connect the Agon to the computer using your USB cable
+d. Identify the port and set it in the Arduino IDE
+e. Now select Upload from the Sketch menu
 
 Once this is complete, disconnect the USB to power down the Agon and remove the jumpers from the headers on the board
 
