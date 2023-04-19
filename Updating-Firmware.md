@@ -6,6 +6,10 @@ Instructions kindly collated by Tim Delmare
 
 This document is currently in draft; please only follow this if you own a Zilog cable for backup recovery
 
+### Disclaimer
+
+The responsibility for any issues during and/or after the firmware upgrade lies with the user
+
 ### Host PCs and OS
 
 This has been tested on:
@@ -71,7 +75,3 @@ Once this has succeeded the Agon will not work properly until you upgrade VDP.
 Once this is complete, disconnect the USB to power down the Agon and remove the jumpers from the headers on the board
 
 The next time you power up you should be running the latest and greatest
-
-### Disclaimer
-
-The responsibility for any issues during and/or after the firmware upgrade lies with the user
