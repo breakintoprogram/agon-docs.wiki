@@ -33,19 +33,20 @@ There are reported compatibility issues with the Arduino IDE / ESPTools running 
 
 If you have already configured the Arduino IDE for Agon then you can skip this step, otherwise follow the instructions here: [Arduino IDE Settings](https://github.com/breakintoprogram/agon-vdp#arduino-ide-settings)
 
+### Update Steps
+
+If you do not have the Zilog cable then the order in which you do things is especially important. Update the MOS first. If you update the VDP first, you will not be able to update MOS using the Agon MOS Flash Upgrader due to changes in the MOS.
+
 ### Update the MOS
 
-If you do not have the Zilog cable then the order in which you do things is especially important.
-
-1. Update MOS first. If you update the VDP first, you will not be able to update MOS using the Agon MOS Flash Upgrader due to changes in the MOS.
-2. Mount the microSD card in your PC and create a directory call `mos` in the root directory if one does not already exist. Copy flash.bin to this directory
-3. Copy MOS.bin to the root directory
-4. Unmount the microSD card and insert it in your Agon
-5. Power the Agon on
-6. Type `*BYE` to quit BBC BASIC
-7. Type `CD ..` to return to root directory (adjust depending on your path)
-8. Type `FLASH MOS.bin 0x81E397C9`
-9. Power off
+1. Mount the microSD card in your PC and create a directory call `mos` in the root directory if one does not already exist. Copy flash.bin to this directory
+2. Copy MOS.bin to the root directory
+3. Unmount the microSD card and insert it in your Agon
+4. Power the Agon on
+5. Type `*BYE` to quit BBC BASIC
+6. Type `CD ..` to return to root directory (adjust depending on your path)
+7. Type `FLASH MOS.bin 0x81E397C9`
+8. Power off
 
 Once this has succeeded the Agon will not work properly until you upgrade VDP.
 
