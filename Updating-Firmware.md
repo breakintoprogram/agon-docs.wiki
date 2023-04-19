@@ -6,6 +6,17 @@ Instructions kindly collated by Tim Delmare
 
 This document is currently in draft; please only follow this if you own a Zilog cable for backup recovery
 
+### Host PCs and OS
+
+This has been tested on:
+
+- Windows 10
+- Windows 11
+- Ubuntu 20.04 LTS
+- Ubuntu 22.04 LTS
+
+There are reported compatibility issues with the Arduino IDE / ESPTools running on MacOS, so your actual mileage may vary on Apple hardware
+
 ### You will need
 
 - A USB cable (the one you are using to power the Agon is probably fine, as long as it supports data as well as power, which most do)
