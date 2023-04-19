@@ -72,4 +72,4 @@ Once this has succeeded the Agon will not work properly until you upgrade VDP.
 4. Identify the port and set it in the Arduino IDE
 5. Now select Upload from the Sketch menu
 
-Once this is complete, the Agon should reboot with the latest and greatest
+Once this is complete, the Agon should automatically reboot with the latest and greatest
