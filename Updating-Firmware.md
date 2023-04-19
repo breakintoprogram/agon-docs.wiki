@@ -22,7 +22,8 @@ There are reported compatibility issues with the Arduino IDE / ESPTools running 
 #### You will need
 
 - A USB cable (the one you are using to power the Agon is probably fine, as long as it supports data as well as power, which most do)
-- An SD card (the one you are using in the Agon)
+- A microSD card (the one you are using in the Agon)
+- A microSD card adapter for your PC
 
 #### Download the following components to your PC
 
