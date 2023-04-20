@@ -47,7 +47,7 @@ If you do not have the Zilog cable then the order in which you do things is espe
 3. Unmount the microSD card and insert it in your Agon
 4. Power the Agon on
 5. Type `*BYE` to quit BBC BASIC
-6. Type `CD ..` to return to root directory (adjust depending on your path)
+6. Type `CD /` to return to root directory (you can also use backslash)
 7. Type `FLASH MOS.bin 0x81E397C9`
 8. Power off
 
