@@ -2,10 +2,6 @@
 
 Instructions kindly collated by Tim Delmare
 
-### IMPORTANT
-
-This document is currently in draft; please only follow this if you own a Zilog cable for backup recovery
-
 ### Disclaimer
 
 The responsibility for any issues during and/or after the firmware upgrade lies with the user
