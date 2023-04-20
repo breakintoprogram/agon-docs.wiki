@@ -58,7 +58,11 @@ Once this has succeeded the Agon will not work properly until you upgrade VDP.
 1. Power the Agon off
 2. Remove the SD card and return to your PC
 3. Copy bbcbasic.bin to the root directory, overwriting any existing file
-4. Eject the SD card and return it to the Agon
+4. Copy the following folders to the root directory to update the examples (optional, but recommended)
+   - examples
+   - resources
+   - tests
+5. Eject the SD card and return it to the Agon
 
 #### 3. Update the VDP
 
@@ -68,4 +72,4 @@ Once this has succeeded the Agon will not work properly until you upgrade VDP.
 4. Identify the port and set it in the Arduino IDE
 5. Now select Upload from the Sketch menu
 
-Once this is complete, the Agon should automatically reboot with the latest and greatest
+Note that compilation may take several minutes. Once this is complete, and the Arduino IDE has uploaded the new code to the ESP32 on the Agon, the Agon should automatically reboot with the latest and greatest.
