@@ -12,6 +12,24 @@ At a higher level, its input is a byte stream from the eZ80F92 main CPU over an 
 
 The ESP32 also outputs data back to the eZ80F92, for example keyboard data and screen information via a custom serial protocol.
 
+## Executing a VDU sequence
+
+### From BBC BASIC
+
+The VDU command interprets each of the integer values following the keyword as an ASCII value. Values between 0 and 255 are accepted, and are separated by commas. If the value is immediately followed by a semicolon `;` then the value is a little-endian word from 0 to 65535.
+
+Example:
+
+`VDU 25, 0, 640; 512;`: Plot a dot in the center of the screen
+
+### From MOS
+
+The VDU command accepts values between 0 and 255 and are separated by spaces.
+
+Example:
+
+`VDU 17 15`: Set the text foreground colour to 15
+
 ## VDU Character Sequences
 
 The VDU command is a work-in-progress with a handful of mappings implemented.
