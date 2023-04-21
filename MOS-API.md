@@ -373,7 +373,7 @@ Returns:
 
 ### 0x15: mos_uopen
 
-Open UART1 (Requires MOS 1.03 RC3 or above)
+Open UART1 (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -401,11 +401,11 @@ Returns:
 
 ### 0x16: mos_uclose
 
-Close UART1 (Requires MOS 1.03 RC3 or above)
+Close UART1 (Requires MOS 1.03 or above)
 
 ### 0x17: mos_ugetc
 
-Read a character from UART1 (Requires MOS 1.03 RC3 or above)
+Read a character from UART1 (Requires MOS 1.03 or above)
 
 Returns:
 
@@ -414,7 +414,7 @@ Returns:
 
 ### 0x18: mos_uputc
 
-Write a character to UART1 (Requires MOS 1.03 RC3 or above)
+Write a character to UART1 (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -426,7 +426,7 @@ Returns:
 
 ### 0x19: mos_getfil
 
-Get a pointer to a FIL structure in MOS (Requires MOS 1.03 RC4 or above)
+Get a pointer to a FIL structure in MOS (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -438,7 +438,7 @@ Returns:
 
 ### 0x1A: mos_fread
 
-Read a block of data from a file (Requires MOS 1.03 RC4 or above)
+Read a block of data from a file (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -452,7 +452,7 @@ Returns:
 
 ### 0x1B: mos_fwrite
 
-Write a block of data to a file (Requires MOS 1.03 RC4 or above)
+Write a block of data to a file (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -466,7 +466,7 @@ Returns:
 
 ### 0x1C: mos_flseek
 
-Move the read/write pointer in a file (Requires MOS 1.03 RC4 or above)
+Move the read/write pointer in a file (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -486,7 +486,7 @@ In addition to the MOS commands, it is possible to access FatFS at a lower level
 
 ### 0x80: ffs_fopen
 
-Open a file (Requires MOS 1.04 RC4 or above)
+Open a file (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -523,7 +523,7 @@ buffer:			DS	256				; Buffer for storing read data
 
 ### 0x81: ffs_fclose
 
-Close a file (Requires MOS 1.04 RC4 or above)
+Close a file (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -539,7 +539,7 @@ See ffs_fopen for an example
 
 ### 0x82: ffs_fread
 
-Read from a file (Requires MOS 1.04 RC4 or above)
+Read from a file (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -558,7 +558,7 @@ See ffs_fopen for an example
 
 ### 0x83: ffs_fwrite
 
-Write to a file (Requires MOS 1.04 RC4 or above)
+Write to a file (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -594,7 +594,7 @@ buffer:			DS	256				; Buffer containing data to write out
 
 ### 0x8E: ffs_feof
 
-Detect end of file (Requires MOS 1.04 RC4 or above)
+Detect end of file (Requires MOS 1.03 or above)
 
 Parameters:
 
@@ -608,7 +608,7 @@ Returns:
 
 ### 0x96: ffs_stat
 
-Get file information (Requires MOS 1.04 RC4 or above)
+Get file information (Requires MOS 1.03 or above)
 
 Parameters:
 
