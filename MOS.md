@@ -37,12 +37,12 @@ It implements the following functionality:
 - Escape is used to quit the editor without entering the text
 - Enter is used to submit the line to the calling application (BBC BASIC, MOS command line, etc)
 
-And from MOS 1.03 RC1 onwards:
+And from MOS 1.03:
 
 - Cursoring left and right off the edge of the screen will wrap the cursor to the adjacent line
 - Home and End keys will cursor to the start and end of the text being edited
 
-And from MOS 1.03 RC2:
+And from MOS 1.03:
 
 - Backspace now wraps correctly when backspacing off the left-hand side of the screen
 - Pressing the UP arrow key when the buffer is empty will retrieve the last entered command
