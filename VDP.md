@@ -22,7 +22,7 @@ Example:
 
 `VDU 25, 0, 640; 512;`: Plot a dot in the center of the screen
 
-### From MOS
+### From MOS (Version 1.03 or greater)
 
 The VDU command accepts values between 0 and 255 and are separated by spaces.
 
@@ -40,8 +40,8 @@ The VDU command is a work-in-progress with a handful of mappings implemented.
 - `VDU 11`: Cursor up
 - `VDU 12`: CLS
 - `VDU 13`: Carriage return
-- `VDU 14`: Page mode ON (VDP 1.03 RC2 or greater)
-- `VDU 15`: Page mode OFF (VDP 1.03 RC2 or greater)
+- `VDU 14`: Page mode ON (VDP 1.03 or greater)
+- `VDU 15`: Page mode OFF (VDP 1.03 or greater)
 - `VDU 16`: CLG
 - `VDU 17 colour`: COLOUR colour
 - `VDU 18, mode, colour`: GCOL mode, colour
@@ -74,7 +74,7 @@ Commands 2 onwards will return their data back to the eZ80 via the serial protoc
 
 NB:
 
-- Prior to MOS 1.03 RC2, these were indexed from &00, not &80. For example, `VDU 23, 0, &02` to request the cursor position.
+- Prior to MOS 1.03 these were indexed from &00, not &80. For example, `VDU 23, 0, &02` to request the cursor position.
 
 ## RTC control
 
