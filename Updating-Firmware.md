@@ -15,7 +15,7 @@ This has been tested on:
 - Ubuntu 20.04 LTS
 - Ubuntu 22.04 LTS
 
-There are reported compatibility issues with the Arduino IDE / ESPTools running on MacOS, so your actual mileage may vary on Apple hardware
+There are reported compatibility issues with the Arduino IDE / ESPTools running on MacOS, especially with the M series CPUs. I have collated some of the workarounds in the 'Configuring the Arduino IDE steps'.
 
 ### Prerequisites
 
