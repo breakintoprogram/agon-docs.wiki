@@ -68,6 +68,10 @@ Sure, there's a crowd-sourced spreadsheet [here](https://docs.google.com/spreads
 
 If you have one, and it's not on the list, then please feel free to add an entry.
 
+### I'm having issues with some video modes
+
+Make sure you have PSRAM enabled when you [compile and transfer the VDP code](https://github.com/breakintoprogram/agon-vdp).
+
 ## Can you add support for hardware {x}?
 
 All suggestions are welcome. If we think your idea has legs, we'll add it to the pile.
