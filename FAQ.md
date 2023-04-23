@@ -70,7 +70,7 @@ If you have one, and it's not on the list, then please feel free to add an entry
 
 ### I'm having issues with some video modes
 
-Make sure you have PSRAM enabled when you [compile and transfer the VDP code](https://github.com/breakintoprogram/agon-vdp).
+Make sure you have PSRAM enabled in the [Arduino IDE settings](https://github.com/breakintoprogram/agon-vdp#arduino-ide-settings) when you compile and transfer the VDP code.
 
 ## Can you add support for hardware {x}?
 
