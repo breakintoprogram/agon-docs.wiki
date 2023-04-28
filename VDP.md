@@ -68,6 +68,7 @@ VDU 23, 0 is reserved for commands sent to the VDP
 - `VDU 23, 0, &86`: Fetch the screen dimensions 
 - `VDU 23, 0, &87`: RTC control (Requires MOS 1.03 or above)
 - `VDU 23, 0, &88, delay; rate; led`: Keyboard Control (Requires MOS 1.03 or above)
+- `VDU 23, 0, &C0, n`: Turn logical screen scaling on and off, where 1=on and 0=off (Requires MOS 1.03 or above)
 - `VDU 23, 0, &FF`: Switch to terminal mode for CP/M
 
 Commands 2 onwards will return their data back to the eZ80 via the serial protocol
