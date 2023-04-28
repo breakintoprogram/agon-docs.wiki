@@ -71,7 +71,7 @@ VDU 23, 0 is reserved for commands sent to the VDP
 - `VDU 23, 0, &C0, n`: Turn logical screen scaling on and off, where 1=on and 0=off (Requires MOS 1.03 or above)
 - `VDU 23, 0, &FF`: Switch to terminal mode for CP/M (This will disable keyboard entry in BBC BASIC/MOS)
 
-Commands 2 onwards will return their data back to the eZ80 via the serial protocol
+Commands between &82 and &88 will return their data back to the eZ80 via the serial protocol
 
 NB:
 
