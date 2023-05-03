@@ -29,7 +29,7 @@ Note that passing a . as the first parameter of RUN is informing MOS to use the 
 
 BBC BASIC needs a full 64K segment, so cannot be run from the MOS folder as a star command.
 
-# Changes specific to Agon Light
+# Summary of Agon Light Specific Changes
 
 ## Star Commands
 
