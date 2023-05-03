@@ -10,7 +10,7 @@ BBC BASIC for Agon is a port of his BBC BASIC for Z80, which is now open source,
 
 BBC BASIC for Z80 runs in Z80 mode, that is within a 64K segment. The interpreter takes around 16K of RAM, leaving around 48K available for user programs and data.
 
-If you are not familiar with the BASIC programming language, or need a refresher on BBC BASIC, please refer to the [official documentation here](https://oldpatientsea.github.io/agon-bbc-basic-manual/0.1/index.html).
+If you are not familiar with the BASIC programming language, or need a refresher on BBC BASIC, please refer to the [official BBC BASIC for Agon documentation here](https://oldpatientsea.github.io/agon-bbc-basic-manual/0.1/index.html).
 
 To run, load into memory and run as follows:
 
