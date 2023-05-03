@@ -10,9 +10,7 @@ BBC BASIC for Agon is a port of his BBC BASIC for Z80, which is now open source,
 
 BBC BASIC for Z80 runs in Z80 mode, that is within a 64K segment. The interpreter takes around 16K of RAM, leaving around 48K available for user programs and data.
 
-If you are not familiar with the BASIC programming language, or need a refresher on BBC BASIC, please refer to the [official documentation here](https://www.bbcbasic.co.uk/bbcbasic/mancpm/index.html), specifically chapters 1 to 4, and the appendices from A onwards.
-
-It needs a full 64K segment, so cannot be run from the MOS folder as a star command.
+If you are not familiar with the BASIC programming language, or need a refresher on BBC BASIC, please refer to the [official documentation here](https://oldpatientsea.github.io/agon-bbc-basic-manual/0.1/index.html).
 
 To run, load into memory and run as follows:
 
@@ -28,6 +26,8 @@ RUN . /path/to/file.bas
 ```
 
 Note that passing a . as the first parameter of RUN is informing MOS to use the default value there (&40000)
+
+BBC BASIC needs a full 64K segment, so cannot be run from the MOS folder as a star command.
 
 # Changes specific to Agon Light
 
