@@ -132,7 +132,14 @@ Syntax: `COLOUR l,r,g,b`
 
 Syntax: `GCOL mode,c`
 
-Set the graphics colour to c; mode is currently ignored.
+Set the graphics colour to c
+
+This has been extended for VDP 1.04:
+
+* The graphics background colour is set as per COLOUR.
+* Mode is applied to graphics operations
+  * 0: Use the current foreground colour
+  * 4: Invert the pixel
 
 ### POINT
 
@@ -157,6 +164,16 @@ Plot supports the following operations:
 Syntax: `GET$(x,y)`
 
 Returns the ASCII character at position x,y
+
+### GET
+
+Syntax: `GET(x,y)` (from BBC BASIC 1.05)
+
+As GET$, but returns the ASCII code of the character at position x, y
+
+Syntax: `GET(p)`
+
+Read and return the value of Z80 port p
 
 ### SOUND
 
