@@ -48,7 +48,10 @@ The VDU command is a work-in-progress with a handful of mappings implemented.
 - `VDU 19, l, p, r, g, b`: COLOUR l, p / COLOUR l, r, g, b
 - `VDU 22, n`: Mode n
 - `VDU 23, n`: UDG / System Commands
+- `VDU 24, left; bottom; right; top;`: Set graphics viewport (VDP 1.04 or greater)
 - `VDU 25, mode, x; y;`: PLOT mode, x, y
+- `VDU 26`: Reset graphics and text viewports (VDP 1.04 or greater)
+- `VDU 28, left, bottom, right, top`: Set text viewport (VDP 1.04 or greater)
 - `VDU 29, x; y;`: Graphics origin
 - `VDU 30`: Home cursor
 - `VDU 31, x, y`: TAB(x, y)
