@@ -262,7 +262,7 @@ Parameters:
 
 Returns:
 - A: Character read
-- F: C set if last character in file, otherwise NC
+- F: C set if last character in file, otherwise NC (MOS 1.04 or greater)
 
 ### 0x0D: mos_fputc
 
