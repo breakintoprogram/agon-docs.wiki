@@ -94,6 +94,10 @@ NB:
 
 - `VDU 23, 7, extent, direction, speed`: Scroll the screen
 
+## VDU 23, 16: Define Cursor Behaviour (Requires VDP 1.04 or greater)
+
+- `VDU 23, 16, setting, mask`: Specify [cursor behaviour](#cursor-behaviour) by ANDing with mask then XORing with setting
+
 ## VDU 23, 27: Sprites and Bitmaps
 
 VDU 23, 27 is reserved for the bitmap and sprite functionality
@@ -162,4 +166,17 @@ When a key is pressed, a packet is sent with the following data:
 From VDP 1.03, the following key data is also returned
 - vkey: The FabGL virtual keycode
 - keydown: 1 if the key is down, 0 if the key is up
+
+## Cursor Behaviour
+
+The following bits are implemented in VDU 23, 16
+
+- `Bit 0 = 1`: Enable scroll protection - text cursor will not scroll when it moves off the bottom/right of the viewport
+- `Bit 0 = 0`: Disable scroll protection (default)
+- `Bit 4 = 1`: Text cursor will wrap to top of screen when it moves off the bottom of the screen
+- `Bit 4 = 0`: Text cursor will scroll when it moves off the bottom of the screen (default)
+- `Bit 5 = 1`: Cursor does not move right after a character is printed
+- `Bit 5 = 0`: Cursor moves right after a character is printed (default)
+- `Bit 6 = 1`: Graphics cursor (VDU 5 mode) carries on off edge of graphics viewport
+- `Bit 6 = 0`: Graphics cursor does an implicit cr/lf when it moves off right of graphics viewport (default)
 
