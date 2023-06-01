@@ -3,7 +3,7 @@
 - [Break Into Program: Agon](http://www.breakintoprogram.co.uk/hardware/computers/agon)
 
 # BBC BASIC
-- [BBC BASIC for Z80 Manual](https://www.bbcbasic.co.uk/bbcbasic/mancpm/index.html)
+- [BBC BASIC for Agon Manual](https://oldpatientsea.github.io/agon-bbc-basic-manual/0.1/index.html)
 
 # Libraries
 - [FabGL](http://www.fabglib.org/index.html)
