@@ -105,8 +105,8 @@ VDU 23, 27 is reserved for the bitmap and sprite functionality
 ### Bitmaps
 
 - `VDU 23, 27, 0, n`: Select bitmap n
-- `VDU 23. 27, 1, n, w; h; b1, b2 ... bn`: Load colour bitmap data into current bitmap
-- `VDU 23, 27, 2, n, w; h; col1; col2; b1, b2 ... bn`: Load monochrome bitmap data into current bitmap
+- `VDU 23, 27, 1, w; h; b1, b2 ... bn`: Load colour bitmap data into current bitmap
+- `VDU 23, 27, 2, w; h; col1; col2; b1, b2 ... bn`: Load monochrome bitmap data into current bitmap
 - `VDU 23, 27, 3, x; y;`: Draw current bitmap on screen at pixel position x, y
 
 ### Sprites
