@@ -64,7 +64,7 @@ All other characters are sent to the screen as ASCII, unaltered.
 VDU 23, 0 is reserved for commands sent to the VDP
 
 - `VDU 23, 0, &81, n`: Set the keyboard locale (0=UK, 1=US, etc) 
-- `VDU 23, 0, &82`: Request cursor position
+- `VDU 23, 0, &82`: Request text cursor position
 - `VDU 23, 0, &83, x; y;`: Get ASCII code of character at character position x, y
 - `VDU 23, 0, &84, x; y;`: Get colour of pixel at pixel position x, y
 - `VDU 23, 0, &85, channel, waveform, volume, freq; duration;`: Send a note to the VDP audio driver
