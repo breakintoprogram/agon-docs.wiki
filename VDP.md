@@ -180,3 +180,47 @@ The following bits are implemented in VDU 23, 16
 - `Bit 6 = 1`: Graphics cursor (VDU 5 mode) carries on off edge of graphics viewport
 - `Bit 6 = 0`: Graphics cursor does an implicit cr/lf when it moves off right of graphics viewport (default)
 
+## Screen Modes
+
+Prior to Version 1.04
+
+| Mode | Horz | Vert | Cols | Refresh |
+|-----:|-----:|-----:|-----:|--------:|
+| 0    | 1024 | 1024 |      | 60hz    |
+
+From Version 1.04 or greater
+
+| Mode | Horz | Vert | Cols | Refresh |
+|-----:|-----:|-----:|-----:|--------:|
+|    0 |  640 |  480 |   16 |    60hz |
+|    1 |  640 |  480 |    4 |    60hz |
+|    2 |  640 |  480 |    2 |    60hz |
+|    3 |  640 |  240 |   64 |    60hz |
+|    4 |  640 |  240 |   16 |    60hz |
+|    5 |  640 |  240 |    4 |    60hz |
+|    6 |  640 |  240 |    2 |    60hz |
+|    8 |  320 |  240 |   64 |    60hz |
+|    9 |  320 |  240 |   16 |    60hz |
+|   10 |  320 |  240 |    4 |    60hz |
+|   11 |  320 |  240 |    2 |    60hz |
+|   12 |  320 |  200 |   64 |    70hz |
+|   13 |  320 |  200 |   16 |    70hz |
+|   14 |  320 |  200 |    4 |    70hz |
+|   15 |  320 |  200 |    2 |    70hz |
+|   16 |  800 |  600 |    4 |    60hz |
+|   17 |  800 |  600 |    2 |    60hz |
+|   18 | 1024 |  768 |    2 |    60hz |
+|  129 |  640 |  480 |    4 |    60hz |
+|  130 |  640 |  480 |    2 |    60hz |
+|  132 |  640 |  240 |   16 |    60hz |
+|  133 |  640 |  240 |    4 |    60hz |
+|  134 |  640 |  240 |    2 |    60hz |
+|  136 |  320 |  240 |   64 |    60hz |
+|  137 |  320 |  240 |   16 |    60hz |
+|  138 |  320 |  240 |    4 |    60hz |
+|  139 |  320 |  240 |    2 |    60hz |
+|  140 |  320 |  200 |   64 |    70hz |
+|  141 |  320 |  200 |   16 |    70hz |
+|  142 |  320 |  200 |    4 |    70hz |
+|  143 |  320 |  200 |    2 |    70hz |
+
