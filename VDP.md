@@ -182,13 +182,18 @@ The following bits are implemented in VDU 23, 16
 
 ## Screen Modes
 
-Prior to Version 1.04
+Modes over 128 are double-buffered
+
+### Prior to Version 1.04
 
 | Mode | Horz | Vert | Cols | Refresh |
 |-----:|-----:|-----:|-----:|--------:|
-| 0    | 1024 | 1024 |      | 60hz    |
+| 0    | 1024 |  768 |    2 | 60hz    |
+| 1    |  512 |  384 |   16 | 60hz    |
+| 2    |  320 |  200 |   64 | 75hz    |
+| 3    |  640 |  480 |   16 | 60hz    |
 
-From Version 1.04 or greater
+### From Version 1.04 or greater
 
 | Mode | Horz | Vert | Cols | Refresh |
 |-----:|-----:|-----:|-----:|--------:|
