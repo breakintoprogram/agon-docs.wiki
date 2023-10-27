@@ -186,8 +186,6 @@ The following bits are implemented in VDU 23, 16
 
 ## Screen Modes
 
-Modes over 128 are double-buffered
-
 ### Prior to Version 1.04
 
 | Mode | Horz | Vert | Cols | Refresh |
@@ -237,4 +235,5 @@ Modes over 128 are double-buffered
 NB:
 
 1. Mode 7 is an emulation of the BBC Micro 'Teletext' mode - a 40x25 character mapped display with inline control codes for colour and graphics effects. This is available from 1.04 RC3.
+2. Modes over 128 are double-buffered.
 
