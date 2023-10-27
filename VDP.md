@@ -208,6 +208,7 @@ Modes over 128 are double-buffered
 |    4 |  640 |  240 |   16 |    60hz |
 |    5 |  640 |  240 |    4 |    60hz |
 |    6 |  640 |  240 |    2 |    60hz |
+|  * 7 |  640 |  480 |   16 |    60hz |
 |    8 |  320 |  240 |   64 |    60hz |
 |    9 |  320 |  240 |   16 |    60hz |
 |   10 |  320 |  240 |    4 |    60hz |
@@ -232,4 +233,8 @@ Modes over 128 are double-buffered
 |  141 |  320 |  200 |   16 |    70hz |
 |  142 |  320 |  200 |    4 |    70hz |
 |  143 |  320 |  200 |    2 |    70hz |
+
+NB:
+
+- Mode 7 is an emulation of the BBC Micro 'Teletext' mode - a 40x25 character mapped display with inline control codes for colour and graphics effects. This is available from 1.04 RC3.
 
