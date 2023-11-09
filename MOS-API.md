@@ -478,6 +478,29 @@ Returns:
 
 - A: FRESULT
 
+### 0x1D: mos_setkbvector
+
+Set a vector (callback routine address) into the VDP keyboard packet receiver in MOS (Requires MOS 1.04 RC2 or greater)
+
+Parameters:
+
+- C: If non-zero then set the top byte of HLU (the callback address) to MB (for when ADL=0)
+- HLU: Pointer to the callback routine
+
+Returns:
+
+- HLU: Value of previous vector (so that routines can be chained)
+
+### 0x1E: mos_getkbmap
+
+Fetch a pointer to the virtual keyboard map (Requires MOS 1.04 RC2 or above)
+
+Parameters: None
+
+Returns:
+
+- IXU: Pointer to the keyboard bitmap (this is always 24 bit)
+
 ***
 
 ## FatFS commands
