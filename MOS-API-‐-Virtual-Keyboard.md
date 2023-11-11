@@ -18,13 +18,13 @@ It is possible to read this keymap directly; it is stored in a bit-packed 16-byt
 
 Example: Reading a virtual keycode in ADL mode (24-bit):
 ```
-		MOSCALL	mos_getkbmap
-		BIT	1, (IX + 3)		; Test bit 25 of the virtual keymap (keycode 26 = LEFT)
+	MOSCALL	mos_getkbmap
+	BIT	1, (IX + 3)		; Test bit 25 of the virtual keymap (keycode 26 = LEFT)
 ```
 Example: Reading a virtual keycode in Z80 mode (16-bit):
 ```
-		MOSCALL	mos_getkbmap
-		BIT.LIL	1, (IX + 15)		; Test bit 121 of the virtual keymap (keycode 122 = RIGHT)
+	MOSCALL	mos_getkbmap
+	BIT.LIL	1, (IX + 15)		; Test bit 121 of the virtual keymap (keycode 122 = RIGHT)
 ```
 
 ## Virtual Keycodes
