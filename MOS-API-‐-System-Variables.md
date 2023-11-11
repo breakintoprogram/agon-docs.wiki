@@ -29,7 +29,20 @@ sysvar_rtc:		EQU	1Ah	; 8: Real time clock data
 sysvar_keydelay:	EQU	22h	; 2: Keyboard repeat delay
 sysvar_keyrate:		EQU	24h	; 2: Keyboard repeat rate
 sysvar_keyled:		EQU	26h	; 1: Keyboard LED status
-sysvar_scrMode:		EQU	27h	; 1: Screen mode (from MOS 1.04)
+;
+; From MOS 1.04 RC1 onwards
+;
+sysvar_scrMode:		EQU	27h	; 1: Screen mode
+;
+; From MOS 1.04 RC3 onwards
+;
+sysvar_rtcEnable:	EQU	28h	; 1: RTC enable flag (0: disabled, 1: use ESP32 RTC)
+sysvar_mouseX:		EQU	29h	; 2: Mouse X position
+sysvar_mouseY:		EQU	2Bh	; 2: Mouse Y position
+sysvar_mouseButtons:	EQU	2Dh	; 1: Mouse button state
+sysvar_mouseWheel:	EQU	2Eh	; 1: Mouse wheel delta
+sysvar_mouseXDelta:	EQU	2Fh	; 2: Mouse X delta
+sysvar_mouseYDelta:	EQU	31h	; 2: Mouse Y delta
 ```
 Example: Reading a virtual keycode in ADL mode (24-bit):
 ```
