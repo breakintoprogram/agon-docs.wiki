@@ -183,7 +183,7 @@ Rename a file on the SD card
 Parameters: 
 
 - HL(U): Address of filename1 (zero terminated)
-- D(E)U: Address of filename2 (zero terminated)
+- DE(U): Address of filename2 (zero terminated)
 
 Returns:
 
@@ -500,6 +500,48 @@ Parameters: None
 Returns:
 
 - IXU: Pointer to the keyboard bitmap (this is always 24 bit)
+
+### 0x1F: mos_i2c_open (Requires MOS 1.04 RC3 or above)
+
+Open the I2C bus as Master
+
+Parameters:
+
+- C: Frequency ID
+
+Returns: None
+
+### 0x20: mos_i2c_close (Requires MOS 1.04 RC3 or above)
+
+Close the I2C bus
+
+Parameters: None
+
+Returns: None
+
+### 0x21: mos_i2c_write (Requires MOS 1.04 RC3 or above)
+
+Write a block of bytes to the I2C bus
+
+Parameters:
+
+- C: I2C Address
+- B: Number of bytes to write (maximum 32)
+- HL(U): Pointer to a buffer to read the bytes from
+
+Returns: None
+
+### 0x22: mos_i2c_read (Requires MOS 1.04 RC3 or above)
+
+Read a block of bytes from the I2C bus
+
+Parameters:
+
+- C: I2C Address
+- B: Number of bytes to read (maximum 32)
+- HL(U): Pointer to a buffer to write the bytes to
+
+Returns: None
 
 ***
 
