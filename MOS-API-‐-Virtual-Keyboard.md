@@ -1,3 +1,34 @@
+The Virtual Keyboard was set up primarily for BBC BASIC to emulate INKEY(-n), where n is one of these numbers below.
+It allows for the user to detect whether a key is pressed, and will return 1 or 0.
+This allows for BASIC programs to check for multiple key presses.
+
+This simple program will check for the cursor keys being pressed, and will allow for diagonals, for example UP and LEFT.
+```
+   10 CLS
+   20 PRINT TAB(0,0);
+   30 PRINT "UP ";INKEY(-58);" "
+   40 PRINT "DOWN ";INKEY(-42);" "
+   50 PRINT "LEFT ";INKEY(-26);" "
+   60 PRINT "RIGHT ";INKEY(-122);" "
+   70 GOTO 20
+```
+## Via MOS
+
+It is possible to read this keymap directly; it is stored in a bit-packed 16-byte table, where each bit position corresponds to a value in the table, where bit 0 is keycode 1 and bit 127 is keycode 128.
+
+Example: Reading a virtual keycode in ADL mode (24-bit):
+```
+		MOSCALL	mos_getkbmap
+		BIT	1, (IX + 3)		; Test bit 25 of the virtual keymap (keycode 26 = LEFT)
+```
+Example: Reading a virtual keycode in Z80 mode (16-bit):
+```
+		MOSCALL	mos_getkbmap
+		BIT.LIL	1, (IX + 15)		; Test bit 121 of the virtual keymap (keycode 122 = RIGHT)
+```
+
+## Virtual Keycodes
+
 | Code | Key           | Code | Key          | Code | Key        | Code | Key          |
 |:-----|:--------------|:-----|:-------------|:-----|:-----------|:-----|:-------------|
 | -001 | Shift         | -017 | Q            | -033 | F0/Print   | -049 | 1            |
