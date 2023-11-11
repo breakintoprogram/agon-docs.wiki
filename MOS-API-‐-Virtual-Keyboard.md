@@ -1,8 +1,8 @@
-The Virtual Keyboard was set up primarily for BBC BASIC to emulate INKEY(-n), where n is one of these numbers below.
-It allows for the user to detect whether a key is pressed, and will return 1 or 0.
-This allows for BASIC programs to check for multiple key presses.
+This feature was introduced from MOS 1.04 RC2 and VDP 1.04 RC2
 
-This simple program will check for the cursor keys being pressed, and will allow for diagonals, for example UP and LEFT.
+The Virtual Keyboard was set up primarily for BBC BASIC to emulate INKEY(-n), where n is one of the numbers in the virtual keycode list in this article. It allows for the user to detect multiple key presses from within a BASIC program. Where possible, the numbers match those in the Acorn standard for compatibility with typed-in programs.
+
+Example: Check for cursor keys being pressed in BASIC
 ```
    10 CLS
    20 PRINT TAB(0,0);
