@@ -13,9 +13,10 @@
 | -011 | Mouse Menu    | -027 | Keypad 6     | -043 | Keypad 8   | -059 | Keypad +     |
 | -012 | Mouse Adjust  | -028 | Keypad 7     | -044 | Keypad 9   | -060 | Keypad -     |
 | -013 |               | -029 | F11          | -045 | Break      | -061 | Keypad Enter | 
-| -014 |               | -030 | F12          | -046 | `/~/?      | -062 | Insert       |
-| -015 |               | -031 | F10          | -047 | UKP/Yen    | -063 | Home         |
+| -014 |               | -030 | F12          | -046 | ` ~        | -062 | Insert       |
+| -015 |               | -031 | F10          | -047 |            | -063 | Home         |
 | -016 |               | -032 | Scroll Lock  | -048 | Backspace  | -064 | PgUp         |
+|      |               |      |              |      |            |      |              |
 | -065 | Caps Lock     | -081 | Shift Lock   | -097 | TAB        | -113 | Escape       |
 | -066 | A             | -082 | S            | -098 | Z          | -114 | F1           |
 | -067 | X             | -083 | C            | -099 | Space      | -115 | F2           |
@@ -24,11 +25,11 @@
 | -070 | J             | -086 | N            | -102 | M          | -118 | F6           |
 | -071 | K             | -087 | L            | -103 | , <        | -119 | F8           |
 | -072 | @             | -088 | ;            | -104 | . >        | -120 | F9           |
-| -073 | :             | -089 | ]            | -105 | / ?        | -121 | \, &#124;    |
+| -073 | :             | -089 | ]            | -105 | / ?        | -121 |              |
 | -074 | Return        | -090 | Delete       | -106 | Copy/End   | -122 | Right        |
-| -075 | Keypad /      | -091 | Keypad # #/~ | -107 | Keypad 0   | -123 | Keypad 4     |
+| -075 | Keypad /      | -091 |              | -107 | Keypad 0   | -123 | Keypad 4     |
 | -076 | Keypad Del    | -092 | Keypad *     | -108 | Keypad 1   | -124 | Keypad 5     |
 | -077 | Keypad .      | -093 | Keypad ,     | -109 | Keypad 3   | -125 | Keypad 2     |
-| -078 | Num Lock      | -094 | =/+          | -110 | NoConvert  | -126 | WinLeft      |
-| -079 | PgDn          | -095 | Left \,&#124;| -111 | Convert    | -127 | WinRight     |
-| -080 | '/"  '/@      | -096 | Right \, _   | -112 | Kana       | -128 | WinMenu      |
+| -078 | Num Lock      | -094 | Keypad = +   | -110 |            | -126 | WinLeft      |
+| -079 | PgDn          | -095 |              | -111 |            | -127 | WinRight     |
+| -080 |               | -096 | _            | -112 |            | -128 | WinMenu      |
