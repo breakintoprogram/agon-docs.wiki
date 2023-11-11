@@ -501,9 +501,9 @@ Returns:
 
 - IXU: Pointer to the keyboard bitmap (this is always 24 bit)
 
-### 0x1F: mos_i2c_open (Requires MOS 1.04 RC3 or above)
+### 0x1F: mos_i2c_open
 
-Open the I2C bus as Master
+Open the I2C bus as Master (Requires MOS 1.04 RC3 or above)
 
 Parameters:
 
@@ -511,17 +511,17 @@ Parameters:
 
 Returns: None
 
-### 0x20: mos_i2c_close (Requires MOS 1.04 RC3 or above)
+### 0x20: mos_i2c_close
 
-Close the I2C bus
+Close the I2C bus (Requires MOS 1.04 RC3 or above)
 
 Parameters: None
 
 Returns: None
 
-### 0x21: mos_i2c_write (Requires MOS 1.04 RC3 or above)
+### 0x21: mos_i2c_write
 
-Write a block of bytes to the I2C bus
+Write a block of bytes to the I2C bus (Requires MOS 1.04 RC3 or above)
 
 Parameters:
 
@@ -531,9 +531,9 @@ Parameters:
 
 Returns: None
 
-### 0x22: mos_i2c_read (Requires MOS 1.04 RC3 or above)
+### 0x22: mos_i2c_read
 
-Read a block of bytes from the I2C bus
+Read a block of bytes from the I2C bus (Requires MOS 1.04 RC3 or above)
 
 Parameters:
 
