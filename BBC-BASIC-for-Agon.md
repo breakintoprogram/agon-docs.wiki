@@ -16,13 +16,19 @@ There are now two versions of BBC BASIC for the Agon
 
 BBC BASIC for Z80 runs in Z80 mode, that is within a 64K segment. The interpreter takes around 16K of RAM, leaving around 48K available for user programs and data.
 
+You can download this version from [here](https://github.com/breakintoprogram/agon-bbc-basic/releases)
+
 ## BBC BASIC for eZ80
 
 BBC BASIC for eZ80 runs in ADL mode and has full access to the Agon RAM without paging. The interpreter takes around 19K of RAM, leaving around 440K available for user programs and data
 
+You can download this version from [here](https://github.com/breakintoprogram/agon-bbc-basic-adl/releases)
+
 ## Loading and Running
 
-Make sure that the BASIC binary files are copied to the root of the Agon SD card. For the sake of clarity, I name them
+Make sure that the BASIC binary files are copied to the root of your Agon SD card.
+
+To distinguish them, use the names:
 
 - `bbcbasic16.bin` for the Z80 version
 - `bbcbasic24.bin` for the eZ80 version
