@@ -51,6 +51,18 @@ NB:
 - BBC BASIC cannot be run from the MOS folder as a star command
 - Passing a . as the first parameter of RUN is informing MOS to use the default value (&40000)
 
+## Checking which version is running
+
+To programatically check which version is running, use the system variable HIMEM
+
+```
+10 IF HIMEM >= &FFFF THEN EZ80%=1 ELSE EZ80%=0
+```
+
+HIMEM is the last physical byte of RAM available to BASIC. On the Z80 version this cannot be greater than &FFFF (65535) as it can only address the 64K segment it is running in. The eZ80 version on the other hand will return a 24-bit address.
+
+This snippet will set the variable EZ80% to 1 for the eZ80 version, or 0 for the Z80 version.
+
 # Summary of Agon Light Specific Changes
 
 ## Star Commands
