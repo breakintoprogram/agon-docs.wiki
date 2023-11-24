@@ -2,7 +2,7 @@
 
 BBC BASIC was rather unique in the way that the language provided support for inline 6502 assembler. BBC BASIC for Z80 carries on this trend with a built in Z80 assembler which is used in pretty much the same way.
 
-For an otherview, please read [this section](https://oldpatientsea.github.io/agon-bbc-basic-manual/0.1/bbc3.html) in the BBC BASIC (Z80) manual on the assembler.
+For more details on using the assembler, please read [this section](https://oldpatientsea.github.io/agon-bbc-basic-manual/0.1/bbc3.html) in the BBC BASIC (Z80) manual.
 
 ### Example
 
