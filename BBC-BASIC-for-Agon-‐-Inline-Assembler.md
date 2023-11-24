@@ -55,7 +55,7 @@ Note that there is a check to see if this is running in BBC BASIC for eZ80. It w
 ```
 and
 ```
-   340 RST.LIS &10 ; Print a character (in A)
+   340 RST &10 ; Print a character (in A)
 
 ```
 
